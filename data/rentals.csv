@@ -1,0 +1,1201 @@
+rental_id,customer_id,city,category,product,start_date,tenure_months,monthly_rent,deposit,status,acquisition_channel
+RNT-0001,CUST-0931,Gurugram,Appliance,43-inch Smart TV,2025-01-01,9,950,2800,returned,Instagram
+RNT-0002,CUST-1218,Hyderabad, workstation ,Ergonomic Chair,2025-01-01,12,500,1000,active,Google Ads
+RNT-0003,CUST-0126,Bengaluru,Appliance,Double Door Refrigerator,2025-01-01,12,1650,1600,active,Partner
+RNT-0004,CUST-0242,Bengaluru,Workstation,Study Table and Chair,2025-01-01,6,500,500,returned,Organic Search
+RNT-0005,CUST-0902,Gurugram,Sofa,L-Shaped Sofa,2025-01-02,3,2200,2200,returned,Organic Search
+RNT-0006,CUST-0007,Delhi,Bed,King Size Bed,2025-01-02,24,1800,1800,active,Partner
+RNT-0007,CUST-0077,Gurugram,Workstation,Ergonomic Chair,2025-01-02,12,700,1400,active,Direct
+RNT-0008,CUST-0531,Delhi,Bed,Single Bed with Storage,2025-01-02,9,800,1600,overdue,Partner
+RNT-0009,CUST-1442,Gurugram,Appliance,Double Door Refrigerator,2025-01-03,6,1550,3100,returned,Direct
+RNT-0010,CUST-1231,Bengaluru,Sofa,L-Shaped Sofa,2025-01-03,6,1900,1900,returned,Instagram
+RNT-0011,CUST-1604,Gurugram,Appliance,Split AC 1.5 Ton,2025-01-04,9,1800,3600,returned,Instagram
+RNT-0012,CUST-0378,Mumbai,Appliance,43-inch Smart TV,2025-01-04,9,1000,2000,overdue,Google Ads
+RNT-0013,CUST-1305,Bengaluru,Workstation,Ergonomic Chair,2025-01-04,12,700,2100,active,Organic Search
+RNT-0014,CUST-0159,Pune,Wardrobe,2-Door Wardrobe,2025-01-05,6,500,1000,returned,Instagram
+RNT-0015,CUST-0874,Delhi,Bed,Queen Size Bed,2025-01-05,9,1350,1400,returned,Google Ads
+RNT-0016,CUST-0296,Jaipur,Bed,King Size Bed  ,2025-01-05,6,1800,3600,overdue,Google Ads
+RNT-0017,CUST-0481,Hyderabad,Bed,Queen Size Bed,2025-01-05,3,1050,2100,returned,Direct
+RNT-0018,CUST-0069,Jaipur,Sofa,L-Shaped Sofa,2025-01-06,18,2450,4900,active,Organic Search
+RNT-0019,CUST-1336,Mumbai,Appliance,Double Door Refrigerator,2025-01-06,6,950,2800,returned,Organic Search
+RNT-0020,CUST-0381,delhi,Wardrobe,3-Door Wardrobe,2025-01-07,12,950,1900,active,Instagram
+RNT-0021,CUST-0802,Gurugram,Wardrobe,2-Door Wardrobe,2025-01-07,3,1000,2000,returned,Google Ads
+RNT-0022,CUST-0118,Gurugram,Workstation,Ergonomic Chair,2025-01-08,12,400,400,active,Instagram
+RNT-0023,CUST-0195,Pune,Bed,Single Bed with Storage,2025-01-08,6,650,1300,returned,Organic Search
+RNT-0024,CUST-1275,Hyderabad,Appliance,Front Load Washing Machine,2025-01-08,12,1050,2100,active,Organic Search
+RNT-0025,CUST-1025,Mumbai,Appliance,43-inch Smart TV,2025-01-09,6,1150,1200,overdue,Instagram
+RNT-0026,CUST-0072,Gurugram,Wardrobe,2-Door Wardrobe,2025-01-09,24,550,1100,active,Organic Search
+RNT-0027,CUST-1715,Delhi,Sofa,L-Shaped Sofa,2025-01-09,12,2300,4600,overdue,Instagram
+RNT-0028,CUST-1610,Mumbai,Bed,King Size Bed,2025-01-10,12,1700,3400,active,Organic Search
+RNT-0029,CUST-1435,Bengaluru,Bed,Queen Size Bed,2025-01-10,3,1050,1000,returned,Google Ads
+RNT-0030,CUST-0072,Mumbai,Wardrobe,3-Door Wardrobe,2025-01-10,12,800,2400,active,Partner
+RNT-0031,CUST-0097,Pune,Dining,6-Seater Dining Set,2025-01-11,6,1150,2300,returned,Partner
+RNT-0032,CUST-0818,Gurugram,Wardrobe,3-Door Wardrobe,2025-01-11,9,950,2800,returned,Referral
+RNT-0033,CUST-0242,Hyderabad,Sofa,3-Seater Fabric Sofa,2025-01-11,3,1500,4500,returned,Partner
+RNT-0034,CUST-1388,Jaipur,Sofa,3-Seater Fabric Sofa,2025-01-11,12,1700,3400,active,Direct
+RNT-0035,CUST-1461,Delhi,Workstation,Ergonomic Chair,2025-01-12,12,600,1200,active,Google Ads
+RNT-0036,CUST-0094,Bengaluru,Sofa,3-Seater Fabric Sofa,2025-01-12,6,1800,3600,returned,Direct
+RNT-0037,CUST-0661,Pune,Dining,6-Seater Dining Set,2025-01-12,9,1050,3200,returned,Organic Search
+RNT-0038,CUST-0718,Gurugram,Bed,Single Bed with Storage,2025-01-12,18,850,1700,active,Direct
+RNT-0039,CUST-0011,Gurugram,Bed,Queen Size Bed,2025-01-13,6,1150,3400,returned,Referral
+RNT-0040,CUST-0703,Gurugram,Sofa,2-Seater Sofa,2025-01-13,6,1350,2700,returned,Referral
+RNT-0041,CUST-0645,Delhi,Wardrobe,2-Door Wardrobe,2025-01-14,18,650,1300,active,Referral
+RNT-0042,CUST-0555,Mumbai,Appliance,43-inch Smart TV,2025-01-14,12,750,2200,active,Partner
+RNT-0043,CUST-0079,Delhi,Dining,6-Seater Dining Set,2025-01-14,6,1400,2800,returned,Google Ads
+RNT-0044,CUST-1656,Delhi,Appliance,Front Load Washing Machine,2025-01-14,3,1450,1400,returned,Organic Search
+RNT-0045,CUST-1325,Gurugram,Sofa,L-Shaped Sofa,2025-01-15,12,1750,1800,overdue,Instagram
+RNT-0046,CUST-0186,Gurugram,Sofa,3-Seater Fabric Sofa,2025-01-16,12,1900,1900,active,Instagram
+RNT-0047,CUST-1161,Gurugram,Appliance,Double Door Refrigerator,2025-01-16,3,1500,1500,returned,Organic Search
+RNT-0048,CUST-0100,Gurugram,Bed,Queen Size Bed,2025-01-16,9,950,1900,returned,Direct
+RNT-0049,CUST-1012,Mumbai,Dining,6-Seater Dining Set,2025-01-16,12,1600,1600,overdue,Partner
+RNT-0050,CUST-1147,Delhi,Dining,4-Seater Dining Set,2025-01-16,6,1000,2000,returned,Organic Search
+RNT-0051,CUST-1574,Jaipur,Workstation,Study Table and Chair,2025-01-17,12,550,1600,active,Organic Search
+RNT-0052,CUST-0091,Jaipur,Workstation,Ergonomic Chair,2025-01-17,9,450,400,returned,Referral
+RNT-0053,CUST-0286,Gurugram,Appliance,43-inch Smart TV,2025-01-17,18,1100,2200,active,Google Ads
+RNT-0054,CUST-0220,Gurugram,Wardrobe,3-Door Wardrobe,2025-01-18,24,1300,2600,active,Organic Search
+RNT-0055,CUST-0050,Hyderabad,Sofa,2-Seater Sofa,2025-01-18,9,1050,2100,returned,Google Ads
+RNT-0056,CUST-1127,Delhi,Dining,6-Seater Dining Set,2025-01-18,6,1400,4200,returned,Google Ads
+RNT-0057,CUST-1443,Hyderabad,Bed,King Size Bed,2025-01-18,18,1250,2500,active,Google Ads
+RNT-0058,CUST-0173,Gurugram,Appliance,Front Load Washing Machine,2025-01-19,24,1300,2600,active,Referral
+RNT-0059,CUST-0819,Gurugram,Workstation,Ergonomic Chair,2025-01-19,3,700,700,returned,Google Ads
+RNT-0060,CUST-1161,Bengaluru,Sofa,2-Seater Sofa,2025-01-19,3,1200,1200,returned,Google Ads
+RNT-0061,CUST-1292,Mumbai,Wardrobe,2-Door Wardrobe,2025-01-19,24,550,600,active,Partner
+RNT-0062,CUST-0136,Gurugram,Sofa,3-Seater Fabric Sofa,2025-01-20,9,1200,1200,returned,Google Ads
+RNT-0063,CUST-0659,Pune,Wardrobe,3-Door Wardrobe,2025-01-21,12,1150,1200,overdue,Organic Search
+RNT-0064,CUST-0538,Delhi,Bed,Single Bed with Storage,2025-01-21,12,1050,2100,active,Organic Search
+RNT-0065,CUST-0576,Mumbai,Sofa,2-Seater Sofa,2025-01-22,9,1350,4000,returned,Organic Search
+RNT-0066,CUST-1628,Mumbai,Appliance,Front Load Washing Machine,2025-01-23,9,1250,2500,returned,Google Ads
+RNT-0067,CUST-1367,Bengaluru,Sofa,2-Seater Sofa,2025-01-23,12,800,800,active,Google Ads
+RNT-0068,CUST-1469,Mumbai,Workstation,Study Table and Chair,2025-01-23,6,500,1000,returned,Organic Search
+RNT-0069,CUST-0216,Jaipur,Bed,Single Bed with Storage,2025-01-24,6,900,2700,returned,Google Ads
+RNT-0070,CUST-0111,Bengaluru,Wardrobe,2-Door Wardrobe,2025-01-24,3,800,800,returned,Google Ads
+RNT-0071,CUST-1727,Bengaluru,Bed,King Size Bed,2025-01-24,6,1850,3700,returned,Direct
+RNT-0072,CUST-0788,Gurugram,Dining,6-Seater Dining Set,2025-01-25,9,1050,2100,returned,Referral
+RNT-0073,CUST-1655,Mumbai,Bed,Single Bed with Storage,2025-01-25,18,950,1900,active,Partner
+RNT-0074,CUST-0116,Pune,Sofa,3-Seater Fabric Sofa,2025-01-25,12,1400,4200,active,Google Ads
+RNT-0075,CUST-1798,Delhi,Sofa,2-Seater Sofa,2025-01-26,18,1350,2700,active,Organic Search
+RNT-0076,CUST-1715,Hyderabad,Bed,Queen Size Bed,2025-01-26,6,1450,4400,returned,Google Ads
+RNT-0077,CUST-1443,Pune,Sofa,2-Seater Sofa,2025-01-26,12,1350,2700,active,Organic Search
+RNT-0078,CUST-0612,Bengaluru,Workstation,Study Table and Chair,2025-01-26,9,450,900,overdue,Partner
+RNT-0079,CUST-0151,Gurugram,Appliance,Double Door Refrigerator,2025-01-26,6,1650,3300,returned,Google Ads
+RNT-0080,CUST-0142,Mumbai,Workstation,Study Table and Chair,2025-01-26,6,550,1100,returned,Direct
+RNT-0081,CUST-0595,Jaipur,Bed,King Size Bed,2025-01-27,6,1250,3800,returned,Referral
+RNT-0082,CUST-0859,Gurugram,Appliance,Front Load Washing Machine,2025-01-27,12,900,2700,active,Google Ads
+RNT-0083,CUST-0058,Delhi,Dining,4-Seater Dining Set,2025-01-27,3,1000,2000,returned,Direct
+RNT-0084,CUST-0645,Bengaluru,Appliance,Double Door Refrigerator,2025-01-27,18,1500,3000,active,Instagram
+RNT-0085,CUST-0146,Gurugram,Appliance,Double Door Refrigerator,2025-01-27,12,1400,1400,active,Organic Search
+RNT-0086,CUST-0131,Hyderabad,Sofa,3-Seater Fabric Sofa,2025-02-01,6,1600,3200,overdue,Organic Search
+RNT-0087,CUST-1127,Bengaluru,Appliance,43-inch Smart TV,2025-02-01,18,850,800,active,Google Ads
+RNT-0088,CUST-0811,Jaipur,Dining,4-Seater Dining Set,2025-02-02,6,750,2200,returned,Organic Search
+RNT-0089,CUST-0205,Gurugram,Appliance,43-inch Smart TV,2025-02-02,6,1200,2400,overdue,Referral
+RNT-0090,CUST-1404,Gurugram,Workstation,Ergonomic Chair,2025-02-03,9,400,800,returned,Organic Search
+RNT-0091,CUST-1712,Pune,Bed,Queen Size Bed,2025-02-03,12,1600,3200,active,Partner
+RNT-0092,CUST-1242,Mumbai,Sofa,2-Seater Sofa,2025-02-03,24,1050,2100,overdue,Instagram
+RNT-0093,CUST-0966,Delhi,Appliance,Double Door Refrigerator,2025-02-04,6,1250,2500,returned,Organic Search
+RNT-0094,CUST-1077,Mumbai,Sofa,2-Seater Sofa,2025-02-04,6,1400,2800,returned,Organic Search
+RNT-0095,CUST-1748,Mumbai,Sofa,2-Seater Sofa,2025-02-04,12,1150,1200,active,Referral
+RNT-0096,CUST-0226,Bengaluru,Workstation,Ergonomic Chair,2025-02-04,12,400,400,active,Referral
+RNT-0097,CUST-0228,Delhi, bed ,Queen Size Bed,2025-02-04,18,1300,2600,active,Direct
+RNT-0098,CUST-0882,Mumbai,Appliance,43-inch Smart TV,2025-02-05,6,1300,2600,overdue,Direct
+RNT-0099,CUST-0603,Hyderabad,Wardrobe,3-Door Wardrobe,2025-02-05,12,900,1800,active,Google Ads
+RNT-0100,CUST-1004,Hyderabad,Sofa,L-Shaped Sofa,2025-02-05,12,1900,3800,active,Google Ads
+RNT-0101,CUST-1601,Gurugram,Appliance,Split AC 1.5 Ton,2025-02-05,9,2250,4500,overdue,Organic Search
+RNT-0102,CUST-0502,Bengaluru,Appliance,Split AC 1.5 Ton,2025-02-06,9,1800,1800,returned,Instagram
+RNT-0103,CUST-1777,Jaipur,Workstation,Ergonomic Chair,2025-02-07,12,650,2000,active,Google Ads
+RNT-0104,CUST-0338,Mumbai,Sofa,L-Shaped Sofa,2025-02-07,6,2100,2100,returned,Direct
+RNT-0105,CUST-1197,Gurugram,Workstation,Study Table and Chair,2025-02-07,12,650,1300,active,Referral
+RNT-0106,CUST-0110,Gurugram,Bed,King Size Bed,2025-02-08,24,1850,3700,active,Organic Search
+RNT-0107,CUST-1781,GURUGRAM,Wardrobe,3-Door Wardrobe,2025-02-08,24,1100,2200,active,Google Ads
+RNT-0108,CUST-0880,Bengaluru,Wardrobe,2-Door Wardrobe,2025-02-09,12,900,1800,active,Organic Search
+RNT-0109,CUST-0833,Bengaluru,Bed,King Size Bed,2025-02-09,18,1550,4600,active,Google Ads
+RNT-0110,CUST-0660,Pune,Appliance,43-inch Smart TV,2025-02-10,6,800,800,returned,Referral
+RNT-0111,CUST-0138,Pune,Workstation,Ergonomic Chair,2025-02-10,12,700,1400,active,Direct
+RNT-0112,CUST-1168,Mumbai,Sofa,3-Seater Fabric Sofa,2025-02-10,3,1450,2900,returned,Google Ads
+RNT-0113,CUST-0123,Bengaluru,Bed,King Size Bed,2025-02-11,12,1650,1600,active,Organic Search
+RNT-0114,CUST-1588,Mumbai,Bed,King Size Bed,2025-02-11,12,1950,3900,active,Referral
+RNT-0115,CUST-1406,Gurugram,Wardrobe,3-Door Wardrobe  ,2025-02-11,18,1150,1200,active,Referral
+RNT-0116,CUST-1384,Gurugram,Workstation,Study Table and Chair  ,2025-02-11,12,450,1400,active,Referral
+RNT-0117,CUST-1161,Pune,Dining,6-Seater Dining Set,2025-02-12,9,1650,1600,returned,Google Ads
+RNT-0118,CUST-0064,Jaipur,Dining,4-Seater Dining Set,2025-02-12,9,750,1500,returned,Instagram
+RNT-0119,CUST-0611,Gurugram,Wardrobe,2-Door Wardrobe,2025-02-12,6,600,1200,returned,Instagram
+RNT-0120,CUST-0046,Bengaluru,Wardrobe,2-Door Wardrobe,2025-02-12,12,950,1900,active,Organic Search
+RNT-0121,CUST-1292,Bengaluru,Appliance,Double Door Refrigerator,2025-02-12,24,1300,2600,active,Google Ads
+RNT-0122,CUST-0319,Gurugram,Bed,Queen Size Bed,2025-02-13,12,1400,1400,active,Google Ads
+RNT-0123,CUST-0357,Gurugram,Wardrobe,3-Door Wardrobe,2025-02-13,9,950,1900,returned,Google Ads
+RNT-0124,CUST-0215,Mumbai,Appliance,43-inch Smart TV,2025-02-13,3,1000,2000,overdue,Google Ads
+RNT-0125,CUST-0712,Hyderabad,Sofa,3-Seater Fabric Sofa,2025-02-14,6,1850,3700,returned,Direct
+RNT-0126,CUST-1637,Hyderabad,Sofa,2-Seater Sofa,2025-02-14,12,1400,2800,active,Instagram
+RNT-0127,CUST-0583,Gurugram,Sofa,L-Shaped Sofa,2025-02-15,12,1850,1800,active,Organic Search
+RNT-0128,CUST-1051,Delhi,Appliance,Front Load Washing Machine,2025-02-16,6,1150,3400,returned,Organic Search
+RNT-0129,CUST-0071,Gurugram,Bed,Queen Size Bed,2025-02-16,18,1100,2200,active,Organic Search
+RNT-0130,CUST-1195,Delhi,Dining,6-Seater Dining Set,2025-02-17,24,1450,2900,active,Direct
+RNT-0131,CUST-0444,Gurugram,Wardrobe,2-Door Wardrobe,2025-02-17,9,650,1300,returned,Google Ads
+RNT-0132,CUST-0588,Pune,Sofa,L-Shaped Sofa,2025-02-17,6,2050,2000,returned,Referral
+RNT-0133,CUST-1272,Delhi, wardrobe ,3-Door Wardrobe,2025-02-19,12,1050,3200,active,Organic Search
+RNT-0134,CUST-0163,Gurugram,Wardrobe,2-Door Wardrobe,2025-02-19,3,500,1000,returned,Organic Search
+RNT-0135,CUST-0038,Mumbai,Appliance,Front Load Washing Machine,2025-02-19,3,1400,2800,returned,Instagram
+RNT-0136,CUST-1223,Gurugram,Sofa,2-Seater Sofa,2025-02-20,12,1200,1200,active,Referral
+RNT-0137,CUST-0013,Gurugram, bed ,King Size Bed,2025-02-20,12,1500,3000,active,Organic Search
+RNT-0138,CUST-0199,Mumbai,Bed,King Size Bed,2025-02-20,3,1750,3500,returned,Partner
+RNT-0139,CUST-1137,Mumbai,Bed,Single Bed with Storage,2025-02-20,3,850,1700,returned,Referral
+RNT-0140,CUST-0925,Mumbai,Sofa,2-Seater Sofa,2025-02-20,6,1200,2400,returned,Partner
+RNT-0141,CUST-0829,Gurugram,Appliance,43-inch Smart TV,2025-02-21,9,850,1700,overdue,Referral
+RNT-0142,CUST-0731,Hyderabad,Appliance,Front Load Washing Machine,2025-02-24,9,1350,2700,returned,Instagram
+RNT-0143,CUST-0859,Mumbai,Bed,King Size Bed,2025-02-24,6,1700,3400,returned,Google Ads
+RNT-0144,CUST-1014,Gurugram,Sofa,2-Seater Sofa,2025-02-24,6,1200,1200,returned,Organic Search
+RNT-0145,CUST-0590,Gurugram,Appliance,Front Load Washing Machine,2025-02-25,9,950,2800,returned,Organic Search
+RNT-0146,CUST-0314,Mumbai,Bed,King Size Bed,2025-02-25,12,1200,2400,active,Direct
+RNT-0147,CUST-0391,Jaipur,Bed,Single Bed with Storage,2025-02-25,6,950,1900,overdue,Instagram
+RNT-0148,CUST-0936,Hyderabad,Sofa,L-Shaped Sofa,2025-02-25,18,2050,2000,active,Organic Search
+RNT-0149,CUST-1407,Gurugram,Sofa,L-Shaped Sofa,2025-02-25,6,1650,1600,returned,Organic Search
+RNT-0150,CUST-1409,Gurugram,Sofa,L-Shaped Sofa,2025-02-26,3,1900,3800,returned,Google Ads
+RNT-0151,CUST-0190,Mumbai,Bed,King Size Bed,2025-02-26,3,1200,1200,returned,Organic Search
+RNT-0152,CUST-0274,Gurugram,Sofa,L-Shaped Sofa,2025-02-27,9,2100,4200,returned,Instagram
+RNT-0153,CUST-1425,Jaipur,Dining,6-Seater Dining Set,2025-02-27,12,1750,3500,active,Direct
+RNT-0154,CUST-0696,Delhi,Dining,6-Seater Dining Set,2025-02-28,12,1750,3500,active,Google Ads
+RNT-0155,CUST-1695,Mumbai,Sofa,3-Seater Fabric Sofa,2025-02-28,9,1850,3700,overdue,Google Ads
+RNT-0156,CUST-1697,Delhi,Dining,6-Seater Dining Set,2025-03-01,12,1050,3200,active,Partner
+RNT-0157,CUST-0081,Mumbai,Bed,King Size Bed,2025-03-01,9,1750,3500,returned,Direct
+RNT-0158,CUST-0169,Bengaluru,Wardrobe,3-Door Wardrobe,2025-03-01,12,1100,2200,active,Google Ads
+RNT-0159,CUST-1272,Jaipur,Sofa,2-Seater Sofa,2025-03-02,3,1200,2400,overdue,Google Ads
+RNT-0160,CUST-0043,Gurugram,Workstation,Study Table and Chair,2025-03-02,9,750,2200,returned,Google Ads
+RNT-0161,CUST-0111,Mumbai,Wardrobe,3-Door Wardrobe,2025-03-02,6,750,1500,returned,Google Ads
+RNT-0162,CUST-1360,Mumbai,Bed,Single Bed with Storage,2025-03-02,6,650,2000,returned,Instagram
+RNT-0163,CUST-0159,Hyderabad,Sofa,3-Seater Fabric Sofa,2025-03-02,6,1600,3200,returned,Direct
+RNT-0164,CUST-0529,Bengaluru,Sofa,L-Shaped Sofa,2025-03-03,9,2050,4100,overdue,Direct
+RNT-0165,CUST-0517,Hyderabad,Sofa,L-Shaped Sofa,2025-03-04,6,2500,5000,overdue,Google Ads
+RNT-0166,CUST-1518,Delhi,Workstation,Ergonomic Chair,2025-03-04,3,550,1100,returned,Direct
+RNT-0167,CUST-0293,Gurugram,Bed,King Size Bed,2025-03-04,3,1550,3100,returned,Organic Search
+RNT-0168,CUST-0274, Gurugram ,Workstation,Ergonomic Chair,2025-03-04,3,450,900,overdue,Referral
+RNT-0169,CUST-0029,Delhi,Appliance,Split AC 1.5 Ton,2025-03-05,12,2300,4600,active,Referral
+RNT-0170,CUST-1308,Pune,Wardrobe,3-Door Wardrobe,2025-03-05,3,800,800,returned,Google Ads
+RNT-0171,CUST-0038,Hyderabad,Wardrobe,3-Door Wardrobe,2025-03-05,6,900,900,returned,Direct
+RNT-0172,CUST-0098,Mumbai,Appliance,Front Load Washing Machine,2025-03-05,12,1150,1200,active,Google Ads
+RNT-0173,CUST-1774,Bengaluru,Appliance,Double Door Refrigerator,2025-03-05,18,1050,3200,active,Instagram
+RNT-0174,CUST-0643,Mumbai,Sofa,L-Shaped Sofa,2025-03-05,3,1650,3300,returned,Organic Search
+RNT-0175,CUST-0600,Pune,Wardrobe,2-Door Wardrobe,2025-03-05,6,800,2400,overdue,Partner
+RNT-0176,CUST-1404,Gurugram,Appliance,Split AC 1.5 Ton,2025-03-06,6,2000,4000,returned,Organic Search
+RNT-0177,CUST-0110,Pune,Wardrobe,2-Door Wardrobe,2025-03-06,18,500,1000,active,Organic Search
+RNT-0178,CUST-0431,DELHI,Bed,Queen Size Bed,2025-03-06,12,1450,1400,active,Instagram
+RNT-0179,CUST-0027,Hyderabad,Workstation,Study Table and Chair,2025-03-06,9,550,600,active,Referral
+RNT-0180,CUST-0853,Gurugram,Sofa,L-Shaped Sofa,2025-03-06,6,2400,7200,returned,Instagram
+RNT-0181,CUST-0127,Bengaluru,Dining,4-Seater Dining Set,2025-03-06,6,750,1500,returned,Organic Search
+RNT-0182,CUST-0900,Delhi,Appliance,Double Door Refrigerator,2025-03-07,9,1150,2300,active,Partner
+RNT-0183,CUST-0574,Delhi,Dining,4-Seater Dining Set,2025-03-07,3,1200,2400,returned,Google Ads
+RNT-0184,CUST-1398,Delhi,Appliance,43-inch Smart TV,2025-03-07,6,750,2200,returned,Organic Search
+RNT-0185,CUST-1254,Pune,Workstation,Ergonomic Chair,2025-03-08,12,550,1100,active,Google Ads
+RNT-0186,CUST-0159,Hyderabad,Wardrobe,2-Door Wardrobe,2025-03-09,3,700,1400,returned,Direct
+RNT-0187,CUST-1731,Mumbai,Bed,King Size Bed,2025-03-09,24,1800,3600,active,Organic Search
+RNT-0188,CUST-0568,Delhi,Wardrobe,3-Door Wardrobe,2025-03-09,12,1300,2600,active,Organic Search
+RNT-0189,CUST-1402,Gurugram,Bed,King Size Bed,2025-03-09,3,1500,4500,returned,Referral
+RNT-0190,CUST-0643,pune,Appliance,Front Load Washing Machine,2025-03-10,18,1300,2600,active,Referral
+RNT-0191,CUST-0717,Bengaluru,Dining,4-Seater Dining Set,2025-03-10,6,850,800,returned,Google Ads
+RNT-0192,CUST-0180, Gurugram ,Sofa,3-Seater Fabric Sofa,2025-03-10,3,1550,3100,returned,Instagram
+RNT-0193,CUST-0171, Pune ,Sofa,3-Seater Fabric Sofa,2025-03-10,6,1350,2700,returned,Instagram
+RNT-0194,CUST-1204,Gurugram,Sofa,3-Seater Fabric Sofa,2025-03-10,3,1500,3000,returned,Google Ads
+RNT-0195,CUST-0135,Jaipur,Workstation,Study Table and Chair,2025-03-11,24,700,700,active,Direct
+RNT-0196,CUST-0689,Gurugram,Bed,King Size Bed,2025-03-11,12,1550,3100,active,Instagram
+RNT-0197,CUST-1681, Pune ,Appliance,Double Door Refrigerator,2025-03-11,9,1050,2100,overdue,Google Ads
+RNT-0198,CUST-0009,Gurugram,Wardrobe,2-Door Wardrobe,2025-03-11,12,950,1000,active,Referral
+RNT-0199,CUST-1027,PUNE,Sofa,3-Seater Fabric Sofa,2025-03-11,6,1800,3600,returned,Direct
+RNT-0200,CUST-0175,Gurugram,Sofa,2-Seater Sofa,2025-03-12,18,1050,3200,active,Partner
+RNT-0201,CUST-0163,Bengaluru,Workstation,Study Table and Chair,2025-03-12,18,650,1300,active,Google Ads
+RNT-0202,CUST-0181,Jaipur,Appliance,43-inch Smart TV,2025-03-12,12,700,1400,active,Organic Search
+RNT-0203,CUST-1687,Gurugram,Bed,Single Bed with Storage,2025-03-12,3,1000,3000,overdue,Organic Search
+RNT-0204,CUST-0069,Gurugram,Appliance,43-inch Smart TV,2025-03-13,9,950,1900,active,Partner
+RNT-0205,CUST-1563,Mumbai,Appliance,Front Load Washing Machine,2025-03-13,12,1350,2700,active,Google Ads
+RNT-0206,CUST-1197,Delhi,Dining,4-Seater Dining Set,2025-03-13,12,1200,2400,active,Organic Search
+RNT-0207,CUST-1412,Gurugram,Sofa,L-Shaped Sofa,2025-03-13,12,1600,3200,active,Organic Search
+RNT-0208,CUST-1587,Bengaluru,Dining,6-Seater Dining Set,2025-03-13,6,1300,2600,returned,Referral
+RNT-0209,CUST-1792,Hyderabad,Bed,Queen Size Bed,2025-03-13,3,1450,4400,returned,Organic Search
+RNT-0210,CUST-0640,Gurugram,Bed,Single Bed with Storage,2025-03-13,12,950,1900,active,Instagram
+RNT-0211,CUST-1174,gurugram,Sofa,2-Seater Sofa,2025-03-14,3,850,800,returned,Organic Search
+RNT-0212,CUST-0105,Pune,Workstation,Study Table and Chair,2025-03-15,3,600,1800,returned,Direct
+RNT-0213,CUST-1656,Gurugram,Bed,King Size Bed,2025-03-15,9,1350,2700,active,Organic Search
+RNT-0214,CUST-1156,Delhi,Bed,King Size Bed,2025-03-15,18,1250,2500,active,Instagram
+RNT-0215,CUST-1282,Delhi,Dining,6-Seater Dining Set,2025-03-15,24,1500,3000,active,Organic Search
+RNT-0216,CUST-0598,Gurugram,Appliance,Split AC 1.5 Ton,2025-03-15,12,2200,6600,active,Organic Search
+RNT-0217,CUST-0554,Pune, dining ,4-Seater Dining Set,2025-03-15,24,1200,3600,active,Direct
+RNT-0218,CUST-1016,Mumbai,Bed,King Size Bed,2025-03-15,9,1750,5200,overdue,Organic Search
+RNT-0219,CUST-0236,Delhi,Appliance,Split AC 1.5 Ton,2025-03-15,12,1600,1600,active,Google Ads
+RNT-0220,CUST-1253,Mumbai,Wardrobe,2-Door Wardrobe,2025-03-17,3,1000,2000,returned,Direct
+RNT-0221,CUST-0007,Delhi,Sofa,2-Seater Sofa,2025-03-17,3,900,900,overdue,Instagram
+RNT-0222,CUST-0812,Delhi,Wardrobe,3-Door Wardrobe,2025-03-17,24,1250,3800,active,Organic Search
+RNT-0223,CUST-0515,Gurugram,Sofa,L-Shaped Sofa,2025-03-17,24,2100,4200,active,Organic Search
+RNT-0224,CUST-1395,Hyderabad,Sofa,L-Shaped Sofa,2025-03-17,6,1900,5700,returned,Referral
+RNT-0225,CUST-1741,Gurugram,Dining,4-Seater Dining Set,2025-03-18,3,850,1700,returned,Google Ads
+RNT-0226,CUST-1196,Bengaluru,Wardrobe,2-Door Wardrobe,2025-03-18,24,800,1600,active,Instagram
+RNT-0227,CUST-1095,Delhi,Appliance,43-inch Smart TV,2025-03-18,12,1000,2000,active,Direct
+RNT-0228,CUST-1172,Delhi,Sofa,2-Seater Sofa,2025-03-19,3,1350,4000,returned,Partner
+RNT-0229,CUST-1418,Gurugram,Workstation,Study Table and Chair,2025-03-19,12,550,1600,active,Partner
+RNT-0230,CUST-1748,Mumbai,Appliance,Front Load Washing Machine,2025-03-20,12,1150,3400,active,Referral
+RNT-0231,CUST-0052,Mumbai,Appliance,Front Load Washing Machine,2025-03-20,18,1000,1000,active,Instagram
+RNT-0232,CUST-0201,Delhi,Bed,Single Bed with Storage,2025-03-20,12,950,2800,active,Organic Search
+RNT-0233,CUST-0051,Gurugram,Bed,King Size Bed,2025-03-20,9,1350,2700,active,Organic Search
+RNT-0234,CUST-1019,Delhi,Sofa,2-Seater Sofa,2025-03-20,9,1200,2400,overdue,Organic Search
+RNT-0235,CUST-0361,Bengaluru,Appliance,43-inch Smart TV,2025-03-21,9,900,1800,active,Organic Search
+RNT-0236,CUST-0036,Pune,Appliance,Front Load Washing Machine,2025-03-21,6,1250,2500,overdue,Instagram
+RNT-0237,CUST-0492,Mumbai,Dining,6-Seater Dining Set,2025-03-21,12,1300,2600,active,Partner
+RNT-0238,CUST-1451,Gurugram,Sofa,2-Seater Sofa,2025-03-21,12,1100,3300,active,Referral
+RNT-0239,CUST-0167,Mumbai,Workstation,Ergonomic Chair,2025-03-21,3,750,1500,overdue,Instagram
+RNT-0240,CUST-0297,Gurugram,Wardrobe,2-Door Wardrobe,2025-03-22,12,500,500,overdue,Referral
+RNT-0241,CUST-0885,Bengaluru,Bed,King Size Bed,2025-03-23,9,1800,3600,active,Instagram
+RNT-0242,CUST-0323,Delhi,Dining,4-Seater Dining Set,2025-03-24,9,1250,2500,overdue,Partner
+RNT-0243,CUST-0994,Jaipur,Dining,4-Seater Dining Set,2025-03-24,12,1050,3200,active,Google Ads
+RNT-0244,CUST-1027,Pune,Sofa,2-Seater Sofa,2025-03-24,18,900,1800,active,Partner
+RNT-0245,CUST-0232,Delhi,Wardrobe,2-Door Wardrobe,2025-03-24,12,950,1000,active,Organic Search
+RNT-0246,CUST-0160,Mumbai,Dining,4-Seater Dining Set,2025-03-24,18,750,1500,active,Organic Search
+RNT-0247,CUST-0531,Delhi,Bed,King Size Bed,2025-03-24,6,1850,3700,returned,Organic Search
+RNT-0248,CUST-0591,Mumbai,Bed,Queen Size Bed,2025-03-24,3,1100,2200,overdue,Organic Search
+RNT-0249,CUST-0934,Mumbai,Sofa,2-Seater Sofa,2025-03-24,6,1000,2000,returned,Referral
+RNT-0250,CUST-1368,Gurugram,Bed,Single Bed with Storage,2025-03-24,24,600,1200,active,Instagram
+RNT-0251,CUST-1088,Jaipur,Appliance,Front Load Washing Machine,2025-03-25,6,850,2600,returned,Instagram
+RNT-0252,CUST-0546,Bengaluru,Sofa,L-Shaped Sofa,2025-03-25,18,1700,1700,active,Google Ads
+RNT-0253,CUST-1719,Gurugram,Sofa,3-Seater Fabric Sofa,2025-03-25,3,1400,4200,returned,Organic Search
+RNT-0254,CUST-1270,Bengaluru,Bed,Queen Size Bed,2025-03-25,3,1200,3600,returned,Referral
+RNT-0255,CUST-1413,Pune,Bed,King Size Bed,2025-03-26,6,1250,2500,returned,Google Ads
+RNT-0256,CUST-0052,Bengaluru,Sofa,3-Seater Fabric Sofa,2025-03-26,6,1600,3200,returned,Direct
+RNT-0257,CUST-0230,Hyderabad,Bed,Queen Size Bed,2025-03-26,9,1600,3200,active,Referral
+RNT-0258,CUST-1715,Mumbai,Dining,4-Seater Dining Set,2025-03-26,6,1100,2200,returned,Google Ads
+RNT-0259,CUST-0888,Delhi,Wardrobe,2-Door Wardrobe,2025-03-26,6,700,1400,returned,Organic Search
+RNT-0260,CUST-0147,Hyderabad,Bed,Queen Size Bed,2025-03-27,12,1350,2700,overdue,Referral
+RNT-0261,CUST-1719,Gurugram,Appliance,Double Door Refrigerator,2025-03-27,18,1650,1600,active,Direct
+RNT-0262,CUST-1395,Bengaluru,Bed,Single Bed with Storage,2025-03-27,3,850,1700,returned,Referral
+RNT-0263,CUST-1136,Delhi,Appliance,Front Load Washing Machine,2025-03-27,12,1100,1100,active,Direct
+RNT-0264,CUST-0359,Bengaluru,Workstation,Ergonomic Chair,2025-03-28,12,750,800,active,Direct
+RNT-0265,CUST-1753,Gurugram,Dining,6-Seater Dining Set,2025-03-28,9,1400,2800,active,Google Ads
+RNT-0266,CUST-0217,Hyderabad,Bed,Queen Size Bed,2025-03-28,18,950,2800,active,Organic Search
+RNT-0267,CUST-0123,Pune,Sofa,3-Seater Fabric Sofa,2025-03-28,18,1250,2500,active,Google Ads
+RNT-0268,CUST-0934,Delhi,Sofa,3-Seater Fabric Sofa,2025-03-28,18,1400,4200,active,Referral
+RNT-0269,CUST-0327,Delhi,Bed,King Size Bed,2025-03-28,9,1250,1200,active,Google Ads
+RNT-0270,CUST-1689,Bengaluru,Wardrobe,2-Door Wardrobe,2025-04-01,6,600,1800,returned,Organic Search
+RNT-0271,CUST-1062,Mumbai,Wardrobe,2-Door Wardrobe,2025-04-02,9,700,1400,active,Google Ads
+RNT-0272,CUST-0531,Hyderabad,Appliance,Split AC 1.5 Ton,2025-04-02,12,1550,4600,active,Organic Search
+RNT-0273,CUST-1463,Bengaluru,Workstation,Ergonomic Chair,2025-04-03,12,700,700,active,Organic Search
+RNT-0274,CUST-1390,Gurugram,Workstation,Ergonomic Chair,2025-04-03,12,400,800,active,Organic Search
+RNT-0275,CUST-1158,Mumbai,Appliance,43-inch Smart TV,2025-04-03,9,950,1900,active,Instagram
+RNT-0276,CUST-0291,Mumbai,Bed,King Size Bed,2025-04-03,12,1450,2900,active,Organic Search
+RNT-0277,CUST-0034,Hyderabad,Dining,4-Seater Dining Set,2025-04-03,12,1300,3900,active,Referral
+RNT-0278,CUST-1678,Delhi,Sofa,3-Seater Fabric Sofa,2025-04-03,12,1700,3400,active,Direct
+RNT-0279,CUST-0195,Mumbai,Workstation,Study Table and Chair,2025-04-04,12,500,1000,active,Referral
+RNT-0280,CUST-1396,Bengaluru,Sofa,L-Shaped Sofa,2025-04-04,6,2150,4300,returned,Instagram
+RNT-0281,CUST-0267,Bengaluru,Dining,4-Seater Dining Set,2025-04-04,12,1100,2200,active,Referral
+RNT-0282,CUST-0031,Bengaluru,Sofa,L-Shaped Sofa,2025-04-05,12,2300,4600,active,Instagram
+RNT-0283,CUST-0093,Gurugram,Bed,Single Bed with Storage,2025-04-05,12,850,800,active,Organic Search
+RNT-0284,CUST-1782,Gurugram,Appliance,43-inch Smart TV,2025-04-05,6,950,1900,returned,Google Ads
+RNT-0285,CUST-1499,Delhi,Dining,4-Seater Dining Set,2025-04-07,6,950,1900,returned,Organic Search
+RNT-0286,CUST-1242,Delhi,Sofa,2-Seater Sofa,2025-04-07,6,1000,2000,returned,Instagram
+RNT-0287,CUST-1786,Delhi,Wardrobe,2-Door Wardrobe,2025-04-07,12,750,1500,active,Organic Search
+RNT-0288,CUST-0068,Gurugram,Sofa,2-Seater Sofa,2025-04-08,3,850,800,overdue,Partner
+RNT-0289,CUST-0930,Mumbai,Bed,Queen Size Bed,2025-04-08,12,1200,2400,active,Google Ads
+RNT-0290,CUST-0079,Bengaluru,Sofa,2-Seater Sofa,2025-04-09,18,1350,2700,active,Organic Search
+RNT-0291,CUST-0040,Delhi,Sofa,3-Seater Fabric Sofa,2025-04-09,24,1850,3700,active,Organic Search
+RNT-0292,CUST-0964,Pune,Dining,6-Seater Dining Set,2025-04-09,6,1400,1400,returned,Instagram
+RNT-0293,CUST-0682,Gurugram,Dining,6-Seater Dining Set,2025-04-09,3,1100,2200,returned,Google Ads
+RNT-0294,CUST-0127,Delhi,Sofa,2-Seater Sofa,2025-04-09,3,1000,2000,overdue,Direct
+RNT-0295,CUST-0792,Delhi,Wardrobe,3-Door Wardrobe,2025-04-09,6,1000,2000,overdue,Referral
+RNT-0296,CUST-0381,Mumbai,Workstation,Study Table and Chair,2025-04-09,24,550,1100,active,Direct
+RNT-0297,CUST-0727,Bengaluru,Sofa,3-Seater Fabric Sofa,2025-04-10,6,1400,2800,returned,Referral
+RNT-0298,CUST-0048,Delhi,Appliance,Double Door Refrigerator,2025-04-10,12,1050,1000,active,Instagram
+RNT-0299,CUST-1679,Pune,Wardrobe,3-Door Wardrobe,2025-04-10,3,800,1600,returned,Organic Search
+RNT-0300,CUST-0313,Mumbai,Wardrobe,2-Door Wardrobe,2025-04-10,24,650,600,active,Partner
+RNT-0301,CUST-0960,Pune,Bed,King Size Bed,2025-04-11,18,1550,3100,active,Organic Search
+RNT-0302,CUST-0013,Delhi,Bed,Single Bed with Storage,2025-04-11,12,700,700,active,Organic Search
+RNT-0303,CUST-1709,Pune,Sofa,L-Shaped Sofa,2025-04-12,24,2400,7200,active,Google Ads
+RNT-0304,CUST-0012,Hyderabad,Sofa,L-Shaped Sofa,2025-04-12,12,2000,6000,active,Referral
+RNT-0305,CUST-0292,Bengaluru,Bed,King Size Bed,2025-04-12,12,1750,1800,active,Referral
+RNT-0306,CUST-0111,Gurugram,Bed,King Size Bed,2025-04-13,12,1750,1800,active,Organic Search
+RNT-0307,CUST-1716,Gurugram,Workstation,Ergonomic Chair,2025-04-13,9,600,1200,active,Organic Search
+RNT-0308,CUST-0123,Bengaluru,Dining,6-Seater Dining Set,2025-04-13,9,1750,1800,active,Organic Search
+RNT-0309,CUST-1256,Delhi,Dining,6-Seater Dining Set,2025-04-14,12,1100,1100,active,Partner
+RNT-0310,CUST-0959,Delhi,Sofa,L-Shaped Sofa,2025-04-14,6,2400,4800,returned,Google Ads
+RNT-0311,CUST-1481,Delhi,Wardrobe,2-Door Wardrobe,2025-04-14,18,600,1800,active,Partner
+RNT-0312,CUST-1594,Jaipur,Sofa,L-Shaped Sofa,2025-04-15,24,2500,5000,overdue,Google Ads
+RNT-0313,CUST-0093,Delhi,Sofa,3-Seater Fabric Sofa,2025-04-15,6,1400,2800,returned,Referral
+RNT-0314,CUST-0564,Gurugram,Workstation,Ergonomic Chair,2025-04-16,12,450,400,active,Google Ads
+RNT-0315,CUST-1387,Mumbai,Sofa,3-Seater Fabric Sofa,2025-04-16,6,1250,1200,overdue,Organic Search
+RNT-0316,CUST-1188,Gurugram,Dining,6-Seater Dining Set,2025-04-16,6,1450,2900,returned,Referral
+RNT-0317,CUST-0973,Hyderabad,Wardrobe,2-Door Wardrobe,2025-04-16,12,1000,2000,active,Organic Search
+RNT-0318,CUST-0130,Gurugram,Wardrobe,3-Door Wardrobe,2025-04-18,3,1250,2500,returned,Google Ads
+RNT-0319,CUST-0284,Bengaluru,Dining,6-Seater Dining Set,2025-04-19,6,1000,2000,returned,Google Ads
+RNT-0320,CUST-1231,Bengaluru,Wardrobe,2-Door Wardrobe,2025-04-19,12,700,1400,active,Organic Search
+RNT-0321,CUST-0869,Delhi,Sofa,2-Seater Sofa,2025-04-19,6,1250,2500,overdue,Referral
+RNT-0322,CUST-1390,Delhi,Wardrobe,2-Door Wardrobe,2025-04-20,12,1000,1000,active,Google Ads
+RNT-0323,CUST-0476,Gurugram,Appliance,43-inch Smart TV,2025-04-20,12,750,800,active,Google Ads
+RNT-0324,CUST-1393,Delhi,Sofa,2-Seater Sofa,2025-04-20,12,800,800,active,Google Ads
+RNT-0325,CUST-0756,Bengaluru,Bed,Queen Size Bed,2025-04-21,24,1200,1200,active,Instagram
+RNT-0326,CUST-1507,Delhi,Sofa,2-Seater Sofa,2025-04-21,3,1350,4000,returned,Referral
+RNT-0327,CUST-1257,Pune,Sofa,3-Seater Fabric Sofa,2025-04-21,12,1550,4600,active,Instagram
+RNT-0328,CUST-0623,Jaipur,Workstation,Ergonomic Chair,2025-04-22,24,750,800,active,Direct
+RNT-0329,CUST-1052,Gurugram,Sofa,3-Seater Fabric Sofa,2025-04-24,12,1550,3100,active,Google Ads
+RNT-0330,CUST-1776,Mumbai,Bed,Queen Size Bed,2025-04-24,6,1150,1200,returned,Direct
+RNT-0331,CUST-0009,Mumbai,Bed,King Size Bed,2025-04-25,12,1700,5100,active,Direct
+RNT-0332,CUST-0484,Gurugram,Wardrobe,2-Door Wardrobe,2025-04-25,6,700,2100,returned,Organic Search
+RNT-0333,CUST-0589,Gurugram, sofa ,2-Seater Sofa,2025-04-25,3,950,1900,returned,Instagram
+RNT-0334,CUST-1348,Gurugram,Dining,4-Seater Dining Set,2025-04-26,6,1000,2000,returned,Organic Search
+RNT-0335,CUST-0933,Delhi,Bed,King Size Bed,2025-04-27,9,1800,3600,active,Instagram
+RNT-0336,CUST-0483,Gurugram,Bed,Queen Size Bed,2025-04-27,9,1300,2600,active,Organic Search
+RNT-0337,CUST-0736,Gurugram,Sofa,L-Shaped Sofa,2025-04-27,18,1650,1600,active,Instagram
+RNT-0338,CUST-1237,Gurugram,Bed,Single Bed with Storage,2025-04-28,12,650,1300,active,Partner
+RNT-0339,CUST-0076,Gurugram,Wardrobe,2-Door Wardrobe,2025-04-28,3,650,1300,returned,Google Ads
+RNT-0340,CUST-1252,Mumbai,Wardrobe,3-Door Wardrobe,2025-04-28,9,800,2400,active,Google Ads
+RNT-0341,CUST-0394,Delhi,Dining,6-Seater Dining Set,2025-05-01,12,1050,3200,active,Direct
+RNT-0342,CUST-0086,Delhi,Sofa,3-Seater Fabric Sofa,2025-05-01,6,1850,3700,returned,Organic Search
+RNT-0343,CUST-0151,Gurugram,Bed,King Size Bed,2025-05-01,12,1950,5800,active,Partner
+RNT-0344,CUST-1132,Mumbai,Workstation,Study Table and Chair,2025-05-02,6,600,1200,returned,Google Ads
+RNT-0345,CUST-0541,Jaipur,Bed,Single Bed with Storage,2025-05-02,24,1000,2000,active,Instagram
+RNT-0346,CUST-0169,Gurugram,Wardrobe,2-Door Wardrobe,2025-05-02,12,500,1500,active,Direct
+RNT-0347,CUST-0640,Hyderabad,Appliance,Split AC 1.5 Ton,2025-05-02,3,1700,5100,returned,Instagram
+RNT-0348,CUST-0084,Bengaluru,Dining,6-Seater Dining Set,2025-05-03,3,1300,2600,returned,Organic Search
+RNT-0349,CUST-0360,Delhi,Bed,Single Bed with Storage,2025-05-03,6,900,1800,overdue,Organic Search
+RNT-0350,CUST-1140,Bengaluru,Appliance,43-inch Smart TV,2025-05-04,18,900,1800,active,Instagram
+RNT-0351,CUST-1194,Hyderabad, dining ,6-Seater Dining Set,2025-05-04,6,1500,3000,overdue,Partner
+RNT-0352,CUST-1609,Mumbai,Wardrobe,3-Door Wardrobe,2025-05-04,12,750,1500,active,Instagram
+RNT-0353,CUST-0125,Bengaluru,Appliance,Front Load Washing Machine,2025-05-05,12,1400,1400,active,Organic Search
+RNT-0354,CUST-0500,Mumbai,Bed,Queen Size Bed,2025-05-05,3,1200,2400,returned,Referral
+RNT-0355,CUST-0976,Mumbai,Bed,King Size Bed,2025-05-05,6,1850,1800,returned,Instagram
+RNT-0356,CUST-0171,Gurugram,Appliance,Double Door Refrigerator,2025-05-06,9,1650,5000,active,Instagram
+RNT-0357,CUST-0136,Delhi,Appliance,Front Load Washing Machine,2025-05-06,18,1150,1200,active,Referral
+RNT-0358,CUST-0433,Pune,Sofa,3-Seater Fabric Sofa,2025-05-06,12,1150,1200,active,Referral
+RNT-0359,CUST-0867,Gurugram, wardrobe ,2-Door Wardrobe,2025-05-06,6,600,1200,returned,Organic Search
+RNT-0360,CUST-0527,Bengaluru,Sofa,3-Seater Fabric Sofa,2025-05-06,12,1600,4800,active,Partner
+RNT-0361,CUST-1753,Pune,Appliance,43-inch Smart TV,2025-05-07,18,1000,3000,active,Referral
+RNT-0362,CUST-0061,Delhi,Workstation,Study Table and Chair,2025-05-07,18,450,900,active,Google Ads
+RNT-0363,CUST-0085,Gurugram,Sofa,2-Seater Sofa,2025-05-08,6,850,800,returned,Google Ads
+RNT-0364,CUST-1044,Bengaluru,Bed,Queen Size Bed,2025-05-09,9,1100,1100,active,Google Ads
+RNT-0365,CUST-1791,Delhi,Sofa,3-Seater Fabric Sofa,2025-05-10,9,1650,3300,active,Partner
+RNT-0366,CUST-0108,Gurugram,Bed,Queen Size Bed,2025-05-10,6,1600,3200,overdue,Partner
+RNT-0367,CUST-0083,Pune,Sofa,3-Seater Fabric Sofa,2025-05-10,12,1600,3200,active,Organic Search
+RNT-0368,CUST-0065,Hyderabad,Appliance,Front Load Washing Machine,2025-05-10,12,800,2400,active,Organic Search
+RNT-0369,CUST-0180,Jaipur,Appliance,Double Door Refrigerator,2025-05-10,3,1500,3000,returned,Direct
+RNT-0370,CUST-1554,Jaipur,Wardrobe,3-Door Wardrobe,2025-05-10,6,800,1600,returned,Referral
+RNT-0371,CUST-0055,Bengaluru,Sofa,L-Shaped Sofa,2025-05-11,6,2600,2600,returned,Referral
+RNT-0372,CUST-0097,Gurugram,Sofa,3-Seater Fabric Sofa,2025-05-11,12,1550,3100,active,Google Ads
+RNT-0373,CUST-1293,Delhi,Wardrobe,2-Door Wardrobe,2025-05-11,6,550,1600,returned,Partner
+RNT-0374,CUST-1300,Delhi,Appliance,Split AC 1.5 Ton,2025-05-12,9,1900,3800,active,Referral
+RNT-0375,CUST-0601,Jaipur,Bed,Single Bed with Storage,2025-05-12,24,1050,1000,active,Organic Search
+RNT-0376,CUST-0643,Mumbai,Bed,King Size Bed,2025-05-12,12,1300,3900,active,Instagram
+RNT-0377,CUST-1371,Gurugram,Bed,Queen Size Bed,2025-05-12,3,1050,2100,returned,Referral
+RNT-0378,CUST-0947,Delhi,Dining,6-Seater Dining Set,2025-05-12,6,1450,2900,overdue,Instagram
+RNT-0379,CUST-0533,Gurugram,Appliance,Double Door Refrigerator,2025-05-12,3,1150,2300,overdue,Direct
+RNT-0380,CUST-0017,Bengaluru,Dining,6-Seater Dining Set,2025-05-12,6,1050,1000,returned,Instagram
+RNT-0381,CUST-1139,Gurugram,Workstation,Study Table and Chair,2025-05-13,18,450,1400,active,Google Ads
+RNT-0382,CUST-0715,Delhi,Bed,Single Bed with Storage,2025-05-14,12,850,2600,active,Google Ads
+RNT-0383,CUST-1757,Delhi,Sofa,L-Shaped Sofa,2025-05-14,9,2300,2300,active,Instagram
+RNT-0384,CUST-1683,Gurugram,Dining,6-Seater Dining Set,2025-05-14,9,1400,2800,active,Organic Search
+RNT-0385,CUST-1687, Mumbai ,Sofa,L-Shaped Sofa,2025-05-15,9,1800,5400,active,Referral
+RNT-0386,CUST-0151,Bengaluru,Sofa,L-Shaped Sofa,2025-05-16,3,2400,2400,overdue,Direct
+RNT-0387,CUST-1639,Pune,Wardrobe,3-Door Wardrobe,2025-05-16,6,900,900,returned,Google Ads
+RNT-0388,CUST-0279,Bengaluru,Appliance,Front Load Washing Machine,2025-05-16,9,1450,2900,active,Organic Search
+RNT-0389,CUST-1091,Gurugram,Dining,4-Seater Dining Set,2025-05-16,3,1150,2300,returned,Organic Search
+RNT-0390,CUST-1133,Hyderabad,Sofa,3-Seater Fabric Sofa,2025-05-16,3,1300,2600,returned,Referral
+RNT-0391,CUST-1412,DELHI,Bed,Single Bed with Storage,2025-05-17,6,650,1300,returned,Partner
+RNT-0392,CUST-0226,Gurugram,Bed,Queen Size Bed,2025-05-18,18,1300,3900,active,Direct
+RNT-0393,CUST-1008,Delhi,Bed,King Size Bed,2025-05-18,9,1600,1600,active,Google Ads
+RNT-0394,CUST-0171,Gurugram,Bed,Queen Size Bed,2025-05-18,3,1600,4800,returned,Instagram
+RNT-0395,CUST-1228,Delhi,Bed,King Size Bed,2025-05-19,6,1750,1800,returned,Organic Search
+RNT-0396,CUST-1279,gurugram,Sofa,3-Seater Fabric Sofa,2025-05-19,6,1600,3200,returned,Organic Search
+RNT-0397,CUST-0913,Pune,Sofa,L-Shaped Sofa,2025-05-19,9,2500,5000,active,Partner
+RNT-0398,CUST-1219,Mumbai,Dining,6-Seater Dining Set,2025-05-21,3,1800,1800,returned,Instagram
+RNT-0399,CUST-0124,Bengaluru,Appliance,Split AC 1.5 Ton,2025-05-21,6,1500,3000,returned,Partner
+RNT-0400,CUST-0074,Gurugram,Sofa,L-Shaped Sofa,2025-05-21,18,1950,2000,active,Instagram
+RNT-0401,CUST-0404,Mumbai,Workstation,Study Table and Chair,2025-05-21,12,750,1500,active,Google Ads
+RNT-0402,CUST-1717,Hyderabad,Bed,King Size Bed,2025-05-21,12,1450,2900,active,Instagram
+RNT-0403,CUST-0021,Hyderabad,Appliance,Double Door Refrigerator,2025-05-22,9,1050,2100,active,Referral
+RNT-0404,CUST-1384,Gurugram,Bed,King Size Bed,2025-05-22,6,1950,3900,returned,Organic Search
+RNT-0405,CUST-0295,Gurugram,Sofa,L-Shaped Sofa,2025-05-22,9,1950,3900,active,Instagram
+RNT-0406,CUST-1127,Bengaluru,Appliance,Front Load Washing Machine,2025-05-23,6,1400,2800,returned,Direct
+RNT-0407,CUST-0166,Hyderabad,Sofa,2-Seater Sofa,2025-05-23,24,1100,3300,active,Instagram
+RNT-0408,CUST-0740,Pune,Sofa,L-Shaped Sofa,2025-05-23,3,2450,4900,returned,Partner
+RNT-0409,CUST-1514,Gurugram,Bed,Queen Size Bed,2025-05-23,24,1150,2300,active,Instagram
+RNT-0410,CUST-1499,Bengaluru,Wardrobe,2-Door Wardrobe,2025-05-24,18,550,600,active,Instagram
+RNT-0411,CUST-0996,Pune,Appliance,Double Door Refrigerator,2025-05-24,24,1300,3900,active,Organic Search
+RNT-0412,CUST-0346,Pune,Bed,Single Bed with Storage,2025-05-24,12,700,700,active,Referral
+RNT-0413,CUST-0425,Gurugram,Sofa,L-Shaped Sofa,2025-05-24,12,2400,7200,active,Organic Search
+RNT-0414,CUST-0775,Hyderabad,Sofa,2-Seater Sofa,2025-05-24,12,950,1900,active,Organic Search
+RNT-0415,CUST-0903,Gurugram,Bed,Single Bed with Storage,2025-05-25,9,1000,2000,active,Instagram
+RNT-0416,CUST-1396,Delhi,Bed,Single Bed with Storage,2025-05-25,6,750,1500,returned,Organic Search
+RNT-0417,CUST-0180,Hyderabad,Workstation,Ergonomic Chair,2025-05-25,9,500,1000,active,Instagram
+RNT-0418,CUST-1664,Pune,Sofa,L-Shaped Sofa,2025-05-25,9,2150,6400,active,Referral
+RNT-0419,CUST-1149,Gurugram,Sofa,L-Shaped Sofa,2025-05-25,6,1950,3900,returned,Instagram
+RNT-0420,CUST-1516,Gurugram,Workstation,Ergonomic Chair,2025-05-26,18,450,400,active,Google Ads
+RNT-0421,CUST-1798,Hyderabad,Bed,King Size Bed,2025-05-26,9,1200,2400,active,Instagram
+RNT-0422,CUST-0956,Delhi,Workstation,Ergonomic Chair,2025-05-26,12,550,1100,active,Partner
+RNT-0423,CUST-0729,Delhi,Sofa,L-Shaped Sofa,2025-05-26,12,1700,1700,active,Partner
+RNT-0424,CUST-1488,Bengaluru,Bed,Queen Size Bed,2025-05-26,9,1550,4600,active,Organic Search
+RNT-0425,CUST-0697,Gurugram,Dining,4-Seater Dining Set,2025-05-26,3,950,2800,returned,Organic Search
+RNT-0426,CUST-1166,Bengaluru,Workstation,Ergonomic Chair,2025-05-27,24,450,400,active,Partner
+RNT-0427,CUST-1390,Hyderabad,Workstation,Ergonomic Chair,2025-05-27,24,550,1100,overdue,Referral
+RNT-0428,CUST-0235,Mumbai,Sofa,2-Seater Sofa,2025-05-27,3,1000,2000,returned,Referral
+RNT-0429,CUST-0378,Gurugram,Appliance,43-inch Smart TV,2025-05-27,18,1250,2500,active,Organic Search
+RNT-0430,CUST-0203,Gurugram,Dining,4-Seater Dining Set,2025-05-27,18,900,1800,active,Google Ads
+RNT-0431,CUST-0382,Delhi,Bed,Single Bed with Storage,2025-05-27,3,750,800,returned,Organic Search
+RNT-0432,CUST-0285,Mumbai,Sofa,2-Seater Sofa,2025-05-28,3,1000,1000,returned,Google Ads
+RNT-0433,CUST-0371,Delhi,Sofa,2-Seater Sofa,2025-05-28,6,1200,1200,returned,Instagram
+RNT-0434,CUST-0554,Hyderabad,Bed,Queen Size Bed,2025-05-28,18,1350,2700,active,Referral
+RNT-0435,CUST-0161,Mumbai,Dining,4-Seater Dining Set,2025-05-28,12,850,1700,overdue,Referral
+RNT-0436,CUST-1265,Jaipur,Bed,Single Bed with Storage,2025-06-01,12,950,1900,overdue,Direct
+RNT-0437,CUST-1536,Gurugram,Sofa,3-Seater Fabric Sofa,2025-06-01,12,1600,1600,active,Google Ads
+RNT-0438,CUST-0136,Hyderabad,Appliance,Front Load Washing Machine,2025-06-01,3,1300,1300,returned,Instagram
+RNT-0439,CUST-0874, Jaipur ,Appliance,43-inch Smart TV,2025-06-01,24,1200,2400,overdue,Direct
+RNT-0440,CUST-1506,Gurugram,Appliance,Split AC 1.5 Ton,2025-06-02,9,2350,2400,active,Google Ads
+RNT-0441,CUST-0521,Mumbai,Wardrobe,3-Door Wardrobe  ,2025-06-02,18,1250,2500,active,Partner
+RNT-0442,CUST-0617,Delhi,Workstation,Study Table and Chair,2025-06-02,24,450,900,active,Organic Search
+RNT-0443,CUST-0169,Bengaluru,Sofa,L-Shaped Sofa,2025-06-02,12,2350,7000,active,Organic Search
+RNT-0444,CUST-0908,Jaipur,Bed,Single Bed with Storage,2025-06-02,24,1050,2100,active,Google Ads
+RNT-0445,CUST-0462,Mumbai,Dining,4-Seater Dining Set,2025-06-03,3,850,2600,returned,Google Ads
+RNT-0446,CUST-0221,Pune,Bed,Single Bed with Storage,2025-06-03,12,650,1300,active,Organic Search
+RNT-0447,CUST-0792,Gurugram,Bed,King Size Bed,2025-06-03,6,1250,2500,returned,Google Ads
+RNT-0448,CUST-0870,pune,Bed,King Size Bed,2025-06-04,24,1950,3900,active,Google Ads
+RNT-0449,CUST-0299,Bengaluru,Sofa,L-Shaped Sofa,2025-06-04,9,2200,4400,active,Instagram
+RNT-0450,CUST-1581,Mumbai,Appliance,43-inch Smart TV,2025-06-04,24,1250,2500,active,Referral
+RNT-0451,CUST-0268,Bengaluru,Appliance,Front Load Washing Machine,2025-06-05,6,1250,2500,overdue,Organic Search
+RNT-0452,CUST-0235,Mumbai,Bed,Single Bed with Storage,2025-06-05,18,900,1800,active,Organic Search
+RNT-0453,CUST-1409,Mumbai,Dining,6-Seater Dining Set,2025-06-05,18,1700,1700,active,Instagram
+RNT-0454,CUST-0773,Bengaluru,Bed,Queen Size Bed,2025-06-05,9,1550,3100,active,Instagram
+RNT-0455,CUST-0107,Bengaluru,Appliance,Front Load Washing Machine,2025-06-06,9,1350,4000,active,Google Ads
+RNT-0456,CUST-1074,delhi,Sofa,3-Seater Fabric Sofa,2025-06-06,9,1650,3300,active,Direct
+RNT-0457,CUST-0874,Bengaluru,Bed,King Size Bed,2025-06-06,3,1350,2700,returned,Referral
+RNT-0458,CUST-0217,Pune,Dining,4-Seater Dining Set,2025-06-06,12,1100,2200,active,Google Ads
+RNT-0459,CUST-1522,Delhi,Bed,Single Bed with Storage,2025-06-06,3,850,1700,returned,Google Ads
+RNT-0460,CUST-1448,Hyderabad,Sofa,L-Shaped Sofa,2025-06-07,9,1950,3900,active,Referral
+RNT-0461,CUST-0195,Gurugram,Wardrobe,2-Door Wardrobe,2025-06-07,9,800,1600,active,Referral
+RNT-0462,CUST-0273,Gurugram,Bed,Single Bed with Storage,2025-06-07,3,900,2700,returned,Instagram
+RNT-0463,CUST-0930,Gurugram,Appliance,Double Door Refrigerator,2025-06-07,12,1200,2400,active,Google Ads
+RNT-0464,CUST-1503,Delhi,Appliance,Split AC 1.5 Ton,2025-06-07,18,1550,1600,active,Partner
+RNT-0465,CUST-0479,Mumbai,Appliance,Front Load Washing Machine,2025-06-07,6,1200,2400,active,Organic Search
+RNT-0466,CUST-1378,Gurugram,Sofa,3-Seater Fabric Sofa,2025-06-07,12,1600,3200,overdue,Organic Search
+RNT-0467,CUST-0184,Pune,Dining,4-Seater Dining Set,2025-06-08,6,700,1400,overdue,Google Ads
+RNT-0468,CUST-1460,Delhi,Bed,Single Bed with Storage,2025-06-08,12,1100,2200,active,Partner
+RNT-0469,CUST-1566,Delhi,Appliance,43-inch Smart TV,2025-06-08,3,800,1600,returned,Organic Search
+RNT-0470,CUST-1543,Hyderabad,Sofa,L-Shaped Sofa,2025-06-08,12,2500,2500,overdue,Organic Search
+RNT-0471,CUST-0842,Pune, dining ,4-Seater Dining Set,2025-06-09,9,950,2800,active,Instagram
+RNT-0472,CUST-0078,Mumbai,Appliance,Split AC 1.5 Ton,2025-06-09,12,2050,4100,active,Referral
+RNT-0473,CUST-1275,Bengaluru,Dining,6-Seater Dining Set,2025-06-09,6,1050,2100,active,Referral
+RNT-0474,CUST-1135,Delhi,Workstation,Study Table and Chair,2025-06-09,24,600,1200,active,Referral
+RNT-0475,CUST-1547,Bengaluru,Appliance,43-inch Smart TV,2025-06-09,6,700,700,active,Referral
+RNT-0476,CUST-1535,Gurugram,Sofa,2-Seater Sofa,2025-06-09,12,900,900,active,Organic Search
+RNT-0477,CUST-0142,Mumbai,Workstation,Ergonomic Chair,2025-06-09,6,700,1400,active,Partner
+RNT-0478,CUST-0133,Gurugram,Bed,Single Bed with Storage,2025-06-09,12,950,1900,active,Partner
+RNT-0479,CUST-0211,Bengaluru,Sofa,2-Seater Sofa,2025-06-10,9,1150,2300,active,Instagram
+RNT-0480,CUST-0654,Gurugram,Wardrobe,3-Door Wardrobe,2025-06-10,24,1300,2600,active,Organic Search
+RNT-0481,CUST-0883,Delhi, wardrobe ,2-Door Wardrobe,2025-06-10,6,700,2100,active,Google Ads
+RNT-0482,CUST-1220,Gurugram,Sofa,L-Shaped Sofa,2025-06-10,18,2450,4900,active,Google Ads
+RNT-0483,CUST-1554,Bengaluru,Wardrobe,3-Door Wardrobe,2025-06-11,9,900,1800,active,Partner
+RNT-0484,CUST-1469,Pune,Appliance,Split AC 1.5 Ton,2025-06-11,12,2200,4400,active,Referral
+RNT-0485,CUST-0261,Bengaluru,Workstation,Ergonomic Chair,2025-06-11,3,550,1100,returned,Google Ads
+RNT-0486,CUST-1481,Delhi,Appliance,Double Door Refrigerator  ,2025-06-12,9,1050,2100,active,Partner
+RNT-0487,CUST-1063,Gurugram,Dining,4-Seater Dining Set,2025-06-12,3,1000,2000,returned,Referral
+RNT-0488,CUST-1492,Jaipur,Workstation,Ergonomic Chair,2025-06-12,3,450,1400,returned,Instagram
+RNT-0489,CUST-1337,Gurugram,Wardrobe,3-Door Wardrobe,2025-06-13,9,1100,3300,active,Organic Search
+RNT-0490,CUST-1507,Jaipur,Bed,King Size Bed,2025-06-13,6,1900,5700,active,Organic Search
+RNT-0491,CUST-1432,Jaipur,Dining,6-Seater Dining Set,2025-06-13,18,1450,2900,active,Referral
+RNT-0492,CUST-1482,Gurugram,Sofa,L-Shaped Sofa,2025-06-14,12,2000,4000,active,Google Ads
+RNT-0493,CUST-1471,Delhi,Bed,King Size Bed,2025-06-14,9,1900,1900,active,Instagram
+RNT-0494,CUST-0113,Gurugram,Wardrobe,3-Door Wardrobe,2025-06-14,12,850,800,active,Direct
+RNT-0495,CUST-0190,Bengaluru,Sofa,2-Seater Sofa,2025-06-14,12,1250,1200,active,Referral
+RNT-0496,CUST-1043,Bengaluru,Bed,Single Bed with Storage,2025-06-15,3,1050,3200,returned,Google Ads
+RNT-0497,CUST-0414,Delhi,Dining,6-Seater Dining Set,2025-06-15,9,1250,3800,active,Referral
+RNT-0498,CUST-1356,Bengaluru,Wardrobe,3-Door Wardrobe,2025-06-16,3,1100,3300,returned,Organic Search
+RNT-0499,CUST-0466,Gurugram,Appliance,Front Load Washing Machine,2025-06-16,3,1450,2900,returned,Google Ads
+RNT-0500,CUST-0604,Mumbai,Dining,6-Seater Dining Set,2025-06-16,3,1350,1400,returned,Organic Search
+RNT-0501,CUST-1311,Gurugram,Sofa,3-Seater Fabric Sofa,2025-06-16,6,1850,3700,active,Instagram
+RNT-0502,CUST-0970,Gurugram,Appliance,Double Door Refrigerator,2025-06-17,24,1700,3400,active,Referral
+RNT-0503,CUST-0653,Mumbai,Bed,Single Bed with Storage,2025-06-18,9,800,2400,active,Google Ads
+RNT-0504,CUST-1509,Pune,Wardrobe,3-Door Wardrobe,2025-06-18,24,700,1400,active,Google Ads
+RNT-0505,CUST-1512,Bengaluru,Wardrobe,2-Door Wardrobe,2025-06-18,6,550,1600,overdue,Instagram
+RNT-0506,CUST-1211,Mumbai,Appliance,Double Door Refrigerator,2025-06-18,12,950,1900,active,Instagram
+RNT-0507,CUST-0580,Pune,Workstation,Study Table and Chair,2025-06-19,24,650,1300,active,Instagram
+RNT-0508,CUST-0498,Mumbai,Workstation,Ergonomic Chair,2025-06-19,6,700,2100,active,Google Ads
+RNT-0509,CUST-1213,Bengaluru,Sofa,3-Seater Fabric Sofa,2025-06-19,6,1550,4600,active,Google Ads
+RNT-0510,CUST-1177,Bengaluru, appliance ,Front Load Washing Machine,2025-06-19,12,1350,2700,active,Referral
+RNT-0511,CUST-0813,Hyderabad,Sofa,L-Shaped Sofa,2025-06-19,6,2550,5100,active,Organic Search
+RNT-0512,CUST-0359,Hyderabad,Appliance,Split AC 1.5 Ton,2025-06-20,12,2250,6800,active,Google Ads
+RNT-0513,CUST-0653,Bengaluru,Bed,King Size Bed,2025-06-20,12,1450,4400,active,Instagram
+RNT-0514,CUST-1759,Gurugram,Workstation,Study Table and Chair,2025-06-20,6,450,900,active,Referral
+RNT-0515,CUST-0182,Jaipur,Wardrobe,3-Door Wardrobe,2025-06-21,6,1150,1200,active,Organic Search
+RNT-0516,CUST-0969,Jaipur,Appliance,Split AC 1.5 Ton,2025-06-21,12,1700,1700,active,Instagram
+RNT-0517,CUST-1258,Delhi,Appliance,Double Door Refrigerator,2025-06-21,3,1050,3200,returned,Organic Search
+RNT-0518,CUST-0680,Gurugram,Sofa,2-Seater Sofa,2025-06-21,12,800,1600,active,Organic Search
+RNT-0519,CUST-1318,Delhi,Bed,King Size Bed,2025-06-21,6,1250,2500,overdue,Referral
+RNT-0520,CUST-0521,Delhi,Sofa,2-Seater Sofa,2025-06-21,6,800,2400,active,Instagram
+RNT-0521,CUST-1198,Bengaluru,Bed,King Size Bed,2025-06-22,12,1600,1600,active,Referral
+RNT-0522,CUST-1279,Gurugram,Dining,4-Seater Dining Set,2025-06-22,6,1000,2000,active,Organic Search
+RNT-0523,CUST-1004,Bengaluru,Appliance,Split AC 1.5 Ton,2025-06-22,9,1850,3700,active,Referral
+RNT-0524,CUST-1182,Gurugram,Bed,Single Bed with Storage,2025-06-22,3,650,600,overdue,Organic Search
+RNT-0525,CUST-1601,Gurugram,Workstation,Study Table and Chair,2025-06-22,6,450,900,active,Direct
+RNT-0526,CUST-0624,Bengaluru,Appliance,43-inch Smart TV,2025-06-22,9,800,1600,active,Organic Search
+RNT-0527,CUST-1323,Delhi,Dining,6-Seater Dining Set,2025-06-23,6,1600,3200,active,Organic Search
+RNT-0528,CUST-1513,Gurugram,Appliance,43-inch Smart TV,2025-06-23,12,1000,2000,overdue,Partner
+RNT-0529,CUST-0111,Gurugram,Sofa,2-Seater Sofa,2025-06-23,12,950,1900,active,Instagram
+RNT-0530,CUST-1525,Delhi,Sofa,3-Seater Fabric Sofa,2025-06-24,6,1500,3000,active,Instagram
+RNT-0531,CUST-0208,Gurugram,Appliance,Front Load Washing Machine,2025-06-24,6,950,2800,active,Google Ads
+RNT-0532,CUST-1199,Jaipur,Bed,King Size Bed,2025-06-24,3,1900,5700,returned,Google Ads
+RNT-0533,CUST-0665,Pune,Dining,4-Seater Dining Set,2025-06-24,12,1100,1100,active,Google Ads
+RNT-0534,CUST-1785,Mumbai,Dining,6-Seater Dining Set,2025-06-24,12,1550,3100,overdue,Google Ads
+RNT-0535,CUST-1739,Jaipur,Workstation,Ergonomic Chair,2025-06-24,12,450,400,active,Instagram
+RNT-0536,CUST-0239,Bengaluru,Dining,6-Seater Dining Set,2025-06-25,3,1150,2300,returned,Instagram
+RNT-0537,CUST-0638,Mumbai,Sofa,2-Seater Sofa,2025-06-25,24,800,800,active,Instagram
+RNT-0538,CUST-1523,Mumbai,Sofa,2-Seater Sofa,2025-06-25,3,1150,2300,returned,Google Ads
+RNT-0539,CUST-0003,Jaipur,Workstation,Study Table and Chair,2025-06-25,3,600,1200,returned,Google Ads
+RNT-0540,CUST-0060,Jaipur,Dining,4-Seater Dining Set,2025-06-26,12,900,1800,active,Organic Search
+RNT-0541,CUST-1325,MUMBAI,Bed,Queen Size Bed,2025-06-27,3,1500,3000,overdue,Google Ads
+RNT-0542,CUST-0039,Pune,Appliance,Double Door Refrigerator,2025-06-27,12,1200,3600,active,Referral
+RNT-0543,CUST-0645,Delhi,Sofa,L-Shaped Sofa,2025-06-27,9,2250,6800,active,Partner
+RNT-0544,CUST-0991,Bengaluru,Wardrobe,2-Door Wardrobe,2025-06-28,6,750,1500,active,Direct
+RNT-0545,CUST-0847,Gurugram,Workstation,Ergonomic Chair,2025-06-28,12,600,1200,active,Organic Search
+RNT-0546,CUST-0334,Gurugram,Workstation,Study Table and Chair,2025-06-28,12,800,800,active,Google Ads
+RNT-0547,CUST-1269,Delhi,Appliance,Front Load Washing Machine,2025-06-28,9,1200,2400,active,Direct
+RNT-0548,CUST-1588,Bengaluru,Dining,6-Seater Dining Set,2025-07-01,6,1700,1700,active,Google Ads
+RNT-0549,CUST-1425,Pune,Bed,King Size Bed,2025-07-01,12,1450,1400,active,Referral
+RNT-0550,CUST-0197,Bengaluru,Sofa,L-Shaped Sofa,2025-07-01,3,2550,5100,overdue,Google Ads
+RNT-0551,CUST-0091,Gurugram,Bed,Queen Size Bed,2025-07-01,6,1100,1100,active,Google Ads
+RNT-0552,CUST-0805,Delhi,Dining,4-Seater Dining Set,2025-07-02,3,1050,3200,returned,Google Ads
+RNT-0553,CUST-0087,Gurugram,Appliance,Split AC 1.5 Ton,2025-07-02,3,2250,4500,returned,Direct
+RNT-0554,CUST-1470,Hyderabad,Wardrobe,2-Door Wardrobe,2025-07-02,12,650,1300,active,Google Ads
+RNT-0555,CUST-1612,Delhi,Sofa,L-Shaped Sofa,2025-07-02,6,2300,6900,active,Instagram
+RNT-0556,CUST-0840,Pune,Dining,4-Seater Dining Set,2025-07-02,6,800,1600,active,Direct
+RNT-0557,CUST-0106,Delhi,Bed,King Size Bed,2025-07-02,12,1250,2500,active,Organic Search
+RNT-0558,CUST-0644,Gurugram,Workstation,Study Table and Chair,2025-07-03,12,750,1500,active,Partner
+RNT-0559,CUST-1725,Gurugram,Appliance,Front Load Washing Machine  ,2025-07-03,3,1400,2800,returned,Referral
+RNT-0560,CUST-0331,Bengaluru,Appliance,Split AC 1.5 Ton,2025-07-03,18,1900,3800,overdue,Referral
+RNT-0561,CUST-0118,Bengaluru, dining ,6-Seater Dining Set,2025-07-03,12,1000,2000,active,Partner
+RNT-0562,CUST-1285,Gurugram,Dining,4-Seater Dining Set,2025-07-03,3,800,1600,overdue,Organic Search
+RNT-0563,CUST-1495,Gurugram,Sofa,L-Shaped Sofa,2025-07-03,3,1800,5400,returned,Direct
+RNT-0564,CUST-0497,Delhi,Wardrobe,3-Door Wardrobe,2025-07-04,12,1150,2300,active,Referral
+RNT-0565,CUST-1714,Gurugram,Bed,Single Bed with Storage,2025-07-04,12,1000,3000,active,Organic Search
+RNT-0566,CUST-0393,Bengaluru,Appliance,Front Load Washing Machine,2025-07-05,6,1200,2400,active,Partner
+RNT-0567,CUST-0496,Pune,Dining,6-Seater Dining Set,2025-07-05,6,1700,3400,active,Organic Search
+RNT-0568,CUST-0436,Bengaluru,Sofa,2-Seater Sofa,2025-07-05,6,850,800,active,Organic Search
+RNT-0569,CUST-1723,Delhi,Workstation,Ergonomic Chair,2025-07-05,9,550,600,active,Referral
+RNT-0570,CUST-1040,Gurugram,Sofa,L-Shaped Sofa,2025-07-06,12,1800,5400,active,Referral
+RNT-0571,CUST-0487,Bengaluru,Wardrobe,2-Door Wardrobe,2025-07-06,24,850,800,active,Google Ads
+RNT-0572,CUST-1477,Gurugram,Bed,King Size Bed,2025-07-06,6,1800,3600,active,Partner
+RNT-0573,CUST-0370,Mumbai,Bed,King Size Bed,2025-07-07,9,1550,3100,active,Referral
+RNT-0574,CUST-1494,Bengaluru,Appliance,Double Door Refrigerator,2025-07-07,9,1600,3200,active,Organic Search
+RNT-0575,CUST-0801,Pune,Sofa,3-Seater Fabric Sofa,2025-07-07,9,1750,3500,active,Direct
+RNT-0576,CUST-0236,Pune,Sofa,2-Seater Sofa,2025-07-07,12,1250,2500,active,Referral
+RNT-0577,CUST-1733,Mumbai,Workstation,Study Table and Chair,2025-07-07,18,500,1500,active,Google Ads
+RNT-0578,CUST-0609,Gurugram,Sofa,L-Shaped Sofa,2025-07-08,12,2100,4200,active,Google Ads
+RNT-0579,CUST-0315,Bengaluru,Dining,4-Seater Dining Set,2025-07-08,3,900,1800,returned,Partner
+RNT-0580,CUST-0506,Pune,Appliance,Split AC 1.5 Ton,2025-07-09,9,1900,5700,active,Instagram
+RNT-0581,CUST-0266,Delhi,Workstation,Ergonomic Chair,2025-07-09,12,700,700,active,Instagram
+RNT-0582,CUST-1491,Gurugram,Dining,6-Seater Dining Set,2025-07-09,9,1200,3600,overdue,Referral
+RNT-0583,CUST-1686,Gurugram,Dining,6-Seater Dining Set,2025-07-10,3,1400,4200,returned,Organic Search
+RNT-0584,CUST-0200,Mumbai, dining ,4-Seater Dining Set,2025-07-10,9,1100,2200,active,Instagram
+RNT-0585,CUST-0042,Delhi,Appliance,43-inch Smart TV,2025-07-11,18,950,1900,active,Referral
+RNT-0586,CUST-1322,Bengaluru,Workstation,Ergonomic Chair,2025-07-11,24,600,1800,active,Google Ads
+RNT-0587,CUST-1358,Gurugram,Appliance,Double Door Refrigerator,2025-07-11,12,1000,1000,active,Organic Search
+RNT-0588,CUST-1197,Delhi,Bed,King Size Bed,2025-07-11,6,1600,1600,active,Organic Search
+RNT-0589,CUST-0496,Gurugram,Sofa,L-Shaped Sofa,2025-07-11,6,2600,5200,active,Google Ads
+RNT-0590,CUST-1359,Gurugram,Workstation,Ergonomic Chair,2025-07-12,18,700,1400,active,Partner
+RNT-0591,CUST-0637,Gurugram,Appliance,43-inch Smart TV,2025-07-13,12,900,1800,active,Google Ads
+RNT-0592,CUST-0508,Gurugram,Dining,6-Seater Dining Set,2025-07-13,18,1800,5400,active,Organic Search
+RNT-0593,CUST-0959,Bengaluru,Workstation,Ergonomic Chair,2025-07-13,12,700,1400,active,Referral
+RNT-0594,CUST-0053,Bengaluru,Appliance,Double Door Refrigerator,2025-07-13,6,1050,1000,active,Partner
+RNT-0595,CUST-0859,Gurugram,Bed,King Size Bed,2025-07-13,18,1650,1600,active,Partner
+RNT-0596,CUST-0218,Gurugram,Dining,6-Seater Dining Set,2025-07-13,6,1100,1100,active,Google Ads
+RNT-0597,CUST-1057,Hyderabad,Dining,6-Seater Dining Set,2025-07-14,6,1050,2100,active,Google Ads
+RNT-0598,CUST-0008,Mumbai,Workstation,Study Table and Chair,2025-07-14,9,650,1300,active,Google Ads
+RNT-0599,CUST-0930,Bengaluru,Workstation,Study Table and Chair,2025-07-14,3,750,1500,returned,Google Ads
+RNT-0600,CUST-0973,Pune,Workstation,Study Table and Chair,2025-07-14,12,550,600,active,Google Ads
+RNT-0601,CUST-0001,Delhi,Sofa,L-Shaped Sofa,2025-07-14,18,2150,4300,active,Partner
+RNT-0602,CUST-1675,Gurugram,Bed,King Size Bed,2025-07-15,6,1950,3900,active,Partner
+RNT-0603,CUST-0532,Delhi,Sofa,3-Seater Fabric Sofa,2025-07-15,12,1650,3300,active,Referral
+RNT-0604,CUST-0086,Jaipur,Wardrobe,3-Door Wardrobe,2025-07-15,6,1000,1000,active,Google Ads
+RNT-0605,CUST-0136,Gurugram,Dining,6-Seater Dining Set,2025-07-15,6,1400,2800,active,Google Ads
+RNT-0606,CUST-1362,Mumbai,Appliance,Double Door Refrigerator,2025-07-15,12,1650,3300,active,Referral
+RNT-0607,CUST-0737,Jaipur,Sofa,3-Seater Fabric Sofa,2025-07-16,12,1800,3600,active,Organic Search
+RNT-0608,CUST-1324,Mumbai,Appliance,Double Door Refrigerator,2025-07-17,6,1400,4200,active,Organic Search
+RNT-0609,CUST-1377,Hyderabad,Appliance,Double Door Refrigerator,2025-07-17,18,1500,3000,active,Direct
+RNT-0610,CUST-0314,Gurugram,Bed,King Size Bed,2025-07-17,18,1700,3400,active,Instagram
+RNT-0611,CUST-0665,Bengaluru,Bed,Single Bed with Storage,2025-07-17,3,950,1000,returned,Instagram
+RNT-0612,CUST-1196,Mumbai,Workstation,Study Table and Chair,2025-07-17,18,600,1200,active,Instagram
+RNT-0613,CUST-1096,Gurugram,Workstation,Ergonomic Chair,2025-07-17,18,400,400,active,Instagram
+RNT-0614,CUST-0126,Gurugram,Wardrobe,3-Door Wardrobe,2025-07-18,18,1250,1200,active,Referral
+RNT-0615,CUST-0644,Hyderabad,Workstation,Ergonomic Chair,2025-07-18,6,550,1100,active,Partner
+RNT-0616,CUST-0655,Gurugram,Appliance,Double Door Refrigerator,2025-07-18,3,1150,2300,returned,Direct
+RNT-0617,CUST-0391,Hyderabad,Appliance,Double Door Refrigerator,2025-07-19,6,1000,1000,active,Organic Search
+RNT-0618,CUST-0962,Gurugram,Sofa,2-Seater Sofa,2025-07-19,12,1200,2400,active,Referral
+RNT-0619,CUST-0482,Gurugram,Bed,King Size Bed,2025-07-20,6,1400,2800,active,Referral
+RNT-0620,CUST-0137,Delhi,Wardrobe,2-Door Wardrobe,2025-07-20,18,1000,1000,active,Google Ads
+RNT-0621,CUST-1558,Bengaluru,Sofa,L-Shaped Sofa,2025-07-20,6,2300,6900,active,Instagram
+RNT-0622,CUST-0642,Mumbai,Appliance,Double Door Refrigerator,2025-07-21,12,1600,1600,active,Partner
+RNT-0623,CUST-0730,Jaipur,Wardrobe,2-Door Wardrobe,2025-07-22,6,750,1500,active,Google Ads
+RNT-0624,CUST-0321,Bengaluru,Bed,King Size Bed,2025-07-22,12,1700,1700,overdue,Google Ads
+RNT-0625,CUST-0988,gurugram,Dining,4-Seater Dining Set,2025-07-22,12,1100,1100,active,Partner
+RNT-0626,CUST-0065,Mumbai,Appliance,Front Load Washing Machine,2025-07-22,12,1000,2000,active,Organic Search
+RNT-0627,CUST-1258,Bengaluru,Sofa,L-Shaped Sofa,2025-07-22,3,1750,3500,returned,Direct
+RNT-0628,CUST-0719,Delhi,Appliance,Split AC 1.5 Ton,2025-07-22,24,2300,4600,active,Google Ads
+RNT-0629,CUST-0754,Jaipur,Dining,6-Seater Dining Set,2025-07-22,9,1700,3400,active,Partner
+RNT-0630,CUST-0156,Delhi,Bed,Single Bed with Storage,2025-07-23,12,800,1600,active,Partner
+RNT-0631,CUST-0943,Bengaluru,Dining,6-Seater Dining Set,2025-07-24,3,1100,2200,returned,Google Ads
+RNT-0632,CUST-0537,Delhi,Sofa,2-Seater Sofa,2025-07-24,6,1300,2600,active,Instagram
+RNT-0633,CUST-1679,Delhi,Appliance,Double Door Refrigerator,2025-07-24,18,1500,1500,active,Organic Search
+RNT-0634,CUST-0228,Mumbai,Sofa,3-Seater Fabric Sofa,2025-07-24,12,1250,2500,active,Referral
+RNT-0635,CUST-0211,Hyderabad,Sofa,L-Shaped Sofa,2025-07-24,3,2300,6900,returned,Referral
+RNT-0636,CUST-0645,Delhi,Dining,6-Seater Dining Set,2025-07-25,9,1600,1600,overdue,Instagram
+RNT-0637,CUST-1728,Pune,Appliance,Front Load Washing Machine,2025-07-25,12,950,1900,active,Google Ads
+RNT-0638,CUST-0805,Hyderabad,Wardrobe,2-Door Wardrobe,2025-07-25,18,650,1300,active,Organic Search
+RNT-0639,CUST-1527,Delhi,Bed,Single Bed with Storage,2025-07-25,9,650,1300,active,Google Ads
+RNT-0640,CUST-0171,Gurugram,Wardrobe,2-Door Wardrobe,2025-07-25,9,650,2000,overdue,Organic Search
+RNT-0641,CUST-0902,Gurugram,Bed,King Size Bed,2025-07-25,3,1900,5700,returned,Google Ads
+RNT-0642,CUST-0700,Pune,Appliance,Double Door Refrigerator,2025-07-26,3,1550,1600,returned,Google Ads
+RNT-0643,CUST-0958,Pune,Sofa,3-Seater Fabric Sofa,2025-07-26,9,1500,3000,active,Organic Search
+RNT-0644,CUST-1461,Pune,Sofa,2-Seater Sofa,2025-07-26,18,1150,2300,active,Instagram
+RNT-0645,CUST-1221,Mumbai,Appliance,Double Door Refrigerator,2025-07-26,3,1500,3000,returned,Google Ads
+RNT-0646,CUST-0166,Mumbai,Bed,King Size Bed,2025-07-28,12,2000,4000,active,Organic Search
+RNT-0647,CUST-0996,Bengaluru,Appliance,43-inch Smart TV,2025-07-28,6,750,1500,active,Direct
+RNT-0648,CUST-0173,Jaipur,Appliance,43-inch Smart TV,2025-07-28,12,850,800,active,Partner
+RNT-0649,CUST-0020,Bengaluru,Wardrobe,2-Door Wardrobe,2025-08-01,3,1000,2000,returned,Instagram
+RNT-0650,CUST-0061,Gurugram,Sofa,3-Seater Fabric Sofa,2025-08-01,6,1150,1200,active,Organic Search
+RNT-0651,CUST-1061,Gurugram,Appliance,Double Door Refrigerator,2025-08-01,12,1300,3900,active,Google Ads
+RNT-0652,CUST-1579,Mumbai,Sofa,L-Shaped Sofa,2025-08-01,9,1850,5600,overdue,Instagram
+RNT-0653,CUST-0727,Hyderabad,Sofa,3-Seater Fabric Sofa,2025-08-01,18,1800,1800,active,Referral
+RNT-0654,CUST-0179,Gurugram,Appliance,Double Door Refrigerator,2025-08-01,12,1050,3200,active,Referral
+RNT-0655,CUST-0420,Mumbai,Bed,King Size Bed,2025-08-01,12,1350,2700,active,Referral
+RNT-0656,CUST-0172,Gurugram,Bed,Queen Size Bed,2025-08-02,24,950,2800,active,Google Ads
+RNT-0657,CUST-0118,Mumbai,Dining,4-Seater Dining Set,2025-08-02,12,700,700,active,Google Ads
+RNT-0658,CUST-0083,Gurugram,Appliance,Split AC 1.5 Ton,2025-08-02,3,1900,5700,returned,Google Ads
+RNT-0659,CUST-0773,Hyderabad,Bed,King Size Bed,2025-08-03,24,1700,1700,active,Partner
+RNT-0660,CUST-1337,Hyderabad,Sofa,3-Seater Fabric Sofa,2025-08-03,3,1200,2400,returned,Instagram
+RNT-0661,CUST-0184,Delhi,Bed,Single Bed with Storage,2025-08-05,12,850,1700,active,Instagram
+RNT-0662,CUST-1460,Gurugram,Sofa,2-Seater Sofa,2025-08-05,3,1150,3400,overdue,Organic Search
+RNT-0663,CUST-1044,Mumbai,Dining,4-Seater Dining Set,2025-08-06,9,950,1000,active,Direct
+RNT-0664,CUST-0089,Hyderabad,Dining,4-Seater Dining Set,2025-08-06,9,750,2200,active,Referral
+RNT-0665,CUST-1052,Delhi,Appliance,Front Load Washing Machine,2025-08-06,12,900,900,active,Organic Search
+RNT-0666,CUST-0778,Gurugram,Bed,Single Bed with Storage,2025-08-06,6,1000,1000,active,Instagram
+RNT-0667,CUST-0011,Gurugram,Sofa,3-Seater Fabric Sofa,2025-08-06,6,1650,3300,active,Referral
+RNT-0668,CUST-0177,delhi,Sofa,L-Shaped Sofa,2025-08-06,9,2350,4700,active,Organic Search
+RNT-0669,CUST-1280,Mumbai,Bed,Single Bed with Storage,2025-08-07,9,800,1600,active,Organic Search
+RNT-0670,CUST-0229,Mumbai,Bed,Single Bed with Storage,2025-08-07,12,750,1500,active,Referral
+RNT-0671,CUST-1588,Pune,Sofa,L-Shaped Sofa,2025-08-07,12,2350,4700,active,Google Ads
+RNT-0672,CUST-0173, Bengaluru ,Bed,Single Bed with Storage,2025-08-07,9,750,1500,active,Referral
+RNT-0673,CUST-1523,Gurugram,Sofa,2-Seater Sofa,2025-08-07,9,1250,2500,active,Organic Search
+RNT-0674,CUST-1784,Mumbai,Sofa,2-Seater Sofa,2025-08-08,12,1100,2200,active,Organic Search
+RNT-0675,CUST-0094,Hyderabad,Appliance,Double Door Refrigerator,2025-08-08,12,1200,3600,active,Google Ads
+RNT-0676,CUST-0017,Gurugram,Wardrobe,3-Door Wardrobe,2025-08-08,18,1100,2200,active,Google Ads
+RNT-0677,CUST-0687, Gurugram ,Bed,Single Bed with Storage,2025-08-08,12,900,900,active,Google Ads
+RNT-0678,CUST-1795,Gurugram,Sofa,2-Seater Sofa,2025-08-09,12,1250,3800,active,Organic Search
+RNT-0679,CUST-1252,Pune,Bed,Queen Size Bed,2025-08-09,18,900,1800,active,Direct
+RNT-0680,CUST-1306,Gurugram,Dining,4-Seater Dining Set,2025-08-09,12,750,1500,active,Google Ads
+RNT-0681,CUST-1045,Gurugram,Appliance,Split AC 1.5 Ton,2025-08-09,9,1850,1800,active,Organic Search
+RNT-0682,CUST-1745,Bengaluru,Dining,6-Seater Dining Set,2025-08-10,6,1200,2400,active,Instagram
+RNT-0683,CUST-0699,Mumbai,Wardrobe,3-Door Wardrobe,2025-08-10,24,1150,1200,active,Partner
+RNT-0684,CUST-0490,Pune,Sofa,2-Seater Sofa,2025-08-10,12,1000,2000,active,Organic Search
+RNT-0685,CUST-1043,Gurugram,Dining,6-Seater Dining Set,2025-08-11,6,1150,3400,active,Google Ads
+RNT-0686,CUST-1504,Gurugram,Appliance,43-inch Smart TV,2025-08-11,24,950,1900,active,Instagram
+RNT-0687,CUST-0702,Pune,Appliance,Double Door Refrigerator,2025-08-12,6,1150,2300,active,Google Ads
+RNT-0688,CUST-0011,Gurugram,Appliance,43-inch Smart TV,2025-08-13,6,1200,2400,overdue,Partner
+RNT-0689,CUST-1146,Delhi,Sofa,L-Shaped Sofa,2025-08-13,12,1600,4800,active,Referral
+RNT-0690,CUST-0042,Gurugram,Appliance,Double Door Refrigerator,2025-08-13,6,1000,3000,active,Instagram
+RNT-0691,CUST-1559,Bengaluru,Dining,4-Seater Dining Set,2025-08-13,9,750,1500,active,Google Ads
+RNT-0692,CUST-1145,Delhi,Wardrobe,2-Door Wardrobe,2025-08-13,9,900,1800,active,Referral
+RNT-0693,CUST-0172,Gurugram,Dining,4-Seater Dining Set,2025-08-13,18,1300,2600,active,Organic Search
+RNT-0694,CUST-0961,Jaipur,Bed,Single Bed with Storage,2025-08-13,18,950,1900,active,Instagram
+RNT-0695,CUST-0076,Mumbai,Wardrobe,3-Door Wardrobe,2025-08-14,9,850,1700,active,Google Ads
+RNT-0696,CUST-0645,Bengaluru,Dining,6-Seater Dining Set,2025-08-14,3,1650,3300,returned,Direct
+RNT-0697,CUST-0215,Gurugram,Bed,King Size Bed,2025-08-14,12,1300,1300,active,Google Ads
+RNT-0698,CUST-0188,Delhi,Sofa,2-Seater Sofa,2025-08-14,9,950,2800,active,Instagram
+RNT-0699,CUST-0108,Jaipur,Bed,Single Bed with Storage,2025-08-16,18,650,2000,active,Organic Search
+RNT-0700,CUST-1485,Pune,Dining,6-Seater Dining Set,2025-08-16,24,1400,4200,active,Instagram
+RNT-0701,CUST-0157,Gurugram,Bed,Single Bed with Storage,2025-08-16,6,850,2600,overdue,Organic Search
+RNT-0702,CUST-0810,Gurugram,Dining,4-Seater Dining Set,2025-08-16,9,950,1900,active,Referral
+RNT-0703,CUST-0495,Gurugram,Appliance,Front Load Washing Machine,2025-08-17,6,1150,3400,active,Organic Search
+RNT-0704,CUST-1408,Gurugram,Bed,Queen Size Bed,2025-08-17,6,1000,3000,overdue,Partner
+RNT-0705,CUST-0062,Mumbai,Appliance,Split AC 1.5 Ton,2025-08-17,12,1850,3700,active,Organic Search
+RNT-0706,CUST-1703,Gurugram,Appliance,Double Door Refrigerator,2025-08-17,12,1350,2700,active,Referral
+RNT-0707,CUST-0815,Gurugram,Dining,4-Seater Dining Set,2025-08-17,9,1250,2500,active,Direct
+RNT-0708,CUST-1254,Delhi,Sofa,2-Seater Sofa,2025-08-17,3,800,1600,returned,Direct
+RNT-0709,CUST-0939,Gurugram,Sofa,L-Shaped Sofa,2025-08-18,9,2400,2400,active,Partner
+RNT-0710,CUST-1560,Hyderabad,Wardrobe,2-Door Wardrobe,2025-08-18,3,750,1500,overdue,Organic Search
+RNT-0711,CUST-1415,Hyderabad,Workstation,Study Table and Chair,2025-08-18,12,800,800,active,Organic Search
+RNT-0712,CUST-0136,Gurugram,Workstation,Study Table and Chair,2025-08-18,3,450,900,returned,Organic Search
+RNT-0713,CUST-0143,Delhi,Wardrobe,3-Door Wardrobe,2025-08-19,6,1150,2300,active,Organic Search
+RNT-0714,CUST-1624,Pune,Sofa,3-Seater Fabric Sofa,2025-08-19,24,1450,2900,active,Referral
+RNT-0715,CUST-0281,Mumbai,Wardrobe,2-Door Wardrobe,2025-08-20,12,650,1300,active,Google Ads
+RNT-0716,CUST-1250,Pune,Sofa,L-Shaped Sofa,2025-08-20,6,2400,2400,active,Partner
+RNT-0717,CUST-0622,Mumbai,Bed,King Size Bed,2025-08-20,6,1550,3100,active,Google Ads
+RNT-0718,CUST-0323,Bengaluru,Appliance,Front Load Washing Machine,2025-08-20,9,1000,2000,overdue,Direct
+RNT-0719,CUST-0123,Gurugram,Appliance,43-inch Smart TV,2025-08-20,3,1000,2000,returned,Referral
+RNT-0720,CUST-0207,Delhi,Appliance,Double Door Refrigerator,2025-08-20,24,1150,2300,active,Organic Search
+RNT-0721,CUST-0225,Gurugram,Appliance,43-inch Smart TV,2025-08-20,12,850,1700,active,Google Ads
+RNT-0722,CUST-1474,Bengaluru,Bed,Single Bed with Storage,2025-08-21,12,1100,2200,active,Partner
+RNT-0723,CUST-0385,Gurugram,Dining,6-Seater Dining Set,2025-08-22,18,1750,5200,active,Referral
+RNT-0724,CUST-0446,Gurugram,Bed,King Size Bed,2025-08-22,6,1250,2500,active,Google Ads
+RNT-0725,CUST-1636,Bengaluru,Appliance,Double Door Refrigerator,2025-08-22,18,1150,1200,active,Referral
+RNT-0726,CUST-1480,Mumbai,Dining,6-Seater Dining Set,2025-08-22,12,1700,3400,active,Google Ads
+RNT-0727,CUST-0582,Gurugram,Sofa,L-Shaped Sofa,2025-08-22,18,1750,5200,active,Referral
+RNT-0728,CUST-1780,Gurugram,Wardrobe,2-Door Wardrobe,2025-08-22,6,1000,3000,active,Direct
+RNT-0729,CUST-0906,Gurugram,Sofa,3-Seater Fabric Sofa,2025-08-23,24,1750,5200,active,Partner
+RNT-0730,CUST-1383,Hyderabad,Wardrobe,2-Door Wardrobe,2025-08-23,12,650,600,active,Google Ads
+RNT-0731,CUST-1244,Jaipur,Sofa,L-Shaped Sofa,2025-08-23,6,1900,1900,active,Google Ads
+RNT-0732,CUST-1170,Pune,Bed,Single Bed with Storage,2025-08-23,9,950,2800,active,Organic Search
+RNT-0733,CUST-0410,Pune,Bed,Single Bed with Storage,2025-08-23,6,1100,2200,active,Partner
+RNT-0734,CUST-1262,Jaipur,Appliance,43-inch Smart TV,2025-08-24,18,1150,3400,active,Partner
+RNT-0735,CUST-0974,Gurugram,Dining,4-Seater Dining Set,2025-08-24,18,1300,2600,overdue,Google Ads
+RNT-0736,CUST-0517,Gurugram,Bed,Queen Size Bed,2025-08-24,12,1350,2700,active,Google Ads
+RNT-0737,CUST-0783,Gurugram,Dining,6-Seater Dining Set,2025-08-25,6,1600,4800,active,Partner
+RNT-0738,CUST-1185,Gurugram,Sofa,2-Seater Sofa,2025-08-25,6,1300,1300,active,Direct
+RNT-0739,CUST-1789,Hyderabad,Bed,King Size Bed,2025-08-25,24,1750,3500,active,Google Ads
+RNT-0740,CUST-0104,Pune,Bed,King Size Bed,2025-08-25,12,1600,3200,active,Organic Search
+RNT-0741,CUST-1363,Gurugram,Workstation,Ergonomic Chair,2025-08-25,9,500,1000,active,Instagram
+RNT-0742,CUST-0860,Delhi,Bed,King Size Bed,2025-08-26,3,1650,3300,overdue,Google Ads
+RNT-0743,CUST-0082,Bengaluru,Workstation,Ergonomic Chair,2025-08-26,24,700,2100,active,Instagram
+RNT-0744,CUST-1092,Delhi,Bed,Single Bed with Storage,2025-08-26,24,900,1800,active,Organic Search
+RNT-0745,CUST-1549,Mumbai,Appliance,Split AC 1.5 Ton,2025-08-26,18,1950,2000,active,Direct
+RNT-0746,CUST-0764,Delhi,Wardrobe,2-Door Wardrobe,2025-08-26,12,700,700,active,Referral
+RNT-0747,CUST-1588,Gurugram,Workstation,Study Table and Chair,2025-08-27,6,700,700,active,Google Ads
+RNT-0748,CUST-0546,Gurugram,Sofa,L-Shaped Sofa,2025-08-27,12,1900,3800,active,Google Ads
+RNT-0749,CUST-0826,Hyderabad,Bed,Queen Size Bed,2025-08-27,6,1200,2400,overdue,Instagram
+RNT-0750,CUST-0150,Delhi,Workstation,Ergonomic Chair,2025-08-27,6,650,1300,active,Google Ads
+RNT-0751,CUST-0518,Delhi,Sofa,3-Seater Fabric Sofa,2025-08-28,12,1800,1800,active,Google Ads
+RNT-0752,CUST-0478,Mumbai,Sofa,2-Seater Sofa,2025-09-01,3,1350,1400,returned,Google Ads
+RNT-0753,CUST-1002,Mumbai,Sofa,2-Seater Sofa,2025-09-01,6,950,1900,active,Referral
+RNT-0754,CUST-0912,Mumbai,Sofa,L-Shaped Sofa,2025-09-01,3,2050,6200,returned,Direct
+RNT-0755,CUST-1147,Bengaluru,Appliance,Front Load Washing Machine,2025-09-02,6,1300,1300,overdue,Google Ads
+RNT-0756,CUST-1490,Bengaluru,Dining,6-Seater Dining Set,2025-09-02,18,1150,2300,active,Organic Search
+RNT-0757,CUST-0083,Bengaluru,Dining,4-Seater Dining Set,2025-09-03,6,1200,1200,active,Google Ads
+RNT-0758,CUST-0751,Hyderabad,Bed,King Size Bed,2025-09-03,6,1950,5800,active,Instagram
+RNT-0759,CUST-1300,Gurugram,Appliance,Split AC 1.5 Ton,2025-09-03,12,2150,6400,active,Google Ads
+RNT-0760,CUST-1423,Delhi,Wardrobe,3-Door Wardrobe,2025-09-03,6,1300,2600,active,Referral
+RNT-0761,CUST-1250,Gurugram,Wardrobe,3-Door Wardrobe,2025-09-03,9,1150,1200,active,Instagram
+RNT-0762,CUST-1640,Delhi,Dining,6-Seater Dining Set,2025-09-03,12,1400,2800,active,Instagram
+RNT-0763,CUST-1023,Bengaluru,Bed,King Size Bed,2025-09-03,18,1550,1600,active,Organic Search
+RNT-0764,CUST-0195,Pune,Bed,King Size Bed,2025-09-04,6,1700,1700,active,Instagram
+RNT-0765,CUST-1088,Gurugram,Dining,6-Seater Dining Set,2025-09-04,6,1200,2400,active,Partner
+RNT-0766,CUST-0492,Pune,Sofa,L-Shaped Sofa,2025-09-05,12,1850,3700,active,Google Ads
+RNT-0767,CUST-0525,Hyderabad,Workstation,Study Table and Chair,2025-09-05,6,750,1500,active,Partner
+RNT-0768,CUST-1080,Delhi,Sofa,3-Seater Fabric Sofa,2025-09-05,6,1850,3700,active,Organic Search
+RNT-0769,CUST-0559,Delhi,Bed,King Size Bed,2025-09-05,24,1800,3600,active,Google Ads
+RNT-0770,CUST-1596,Jaipur,Dining,4-Seater Dining Set,2025-09-05,3,1250,3800,active,Organic Search
+RNT-0771,CUST-0376,Bengaluru,Appliance,Front Load Washing Machine,2025-09-06,12,950,1000,active,Instagram
+RNT-0772,CUST-1506,Gurugram,Sofa,L-Shaped Sofa,2025-09-06,12,1650,5000,active,Organic Search
+RNT-0773,CUST-0359,Delhi,Sofa,3-Seater Fabric Sofa,2025-09-06,12,1750,1800,active,Instagram
+RNT-0774,CUST-1128,Gurugram,Appliance,Split AC 1.5 Ton,2025-09-06,3,2350,7000,active,Organic Search
+RNT-0775,CUST-0591,Gurugram,Sofa,L-Shaped Sofa,2025-09-06,3,1950,5800,active,Google Ads
+RNT-0776,CUST-0198,Pune,Wardrobe,3-Door Wardrobe,2025-09-07,3,700,1400,active,Referral
+RNT-0777,CUST-0682,Delhi,Sofa,3-Seater Fabric Sofa,2025-09-07,12,1450,1400,active,Referral
+RNT-0778,CUST-0472,Bengaluru,Wardrobe,2-Door Wardrobe,2025-09-07,6,900,2700,active,Referral
+RNT-0779,CUST-0835,Bengaluru,Dining,6-Seater Dining Set,2025-09-09,9,1750,3500,active,Google Ads
+RNT-0780,CUST-0558,Mumbai,Workstation,Study Table and Chair,2025-09-09,12,500,500,active,Organic Search
+RNT-0781,CUST-0688,Pune,Sofa,2-Seater Sofa,2025-09-09,6,1400,2800,active,Direct
+RNT-0782,CUST-0015,Bengaluru,Bed,Queen Size Bed,2025-09-09,18,1500,3000,active,Partner
+RNT-0783,CUST-0336,Pune,Bed,King Size Bed,2025-09-09,9,1700,5100,active,Partner
+RNT-0784,CUST-1796,Gurugram,Sofa,3-Seater Fabric Sofa,2025-09-09,6,1900,3800,active,Referral
+RNT-0785,CUST-0645,Gurugram,Workstation,Ergonomic Chair,2025-09-09,3,550,1100,active,Instagram
+RNT-0786,CUST-0885,Delhi,Dining,6-Seater Dining Set,2025-09-09,12,1650,3300,active,Instagram
+RNT-0787,CUST-0096,Delhi,Bed,Queen Size Bed,2025-09-10,9,950,1000,active,Instagram
+RNT-0788,CUST-1147,Gurugram,Wardrobe,2-Door Wardrobe,2025-09-10,9,900,2700,active,Google Ads
+RNT-0789,CUST-0112,Delhi,Sofa,2-Seater Sofa,2025-09-10,18,900,1800,active,Organic Search
+RNT-0790,CUST-1559,Gurugram,Sofa,L-Shaped Sofa,2025-09-10,12,2500,2500,active,Google Ads
+RNT-0791,CUST-1101,Gurugram,Workstation,Ergonomic Chair,2025-09-10,9,500,1500,active,Direct
+RNT-0792,CUST-0195,Delhi,Bed,Single Bed with Storage,2025-09-10,18,800,1600,active,Organic Search
+RNT-0793,CUST-1614,Bengaluru,Appliance,Double Door Refrigerator,2025-09-11,6,1000,2000,active,Google Ads
+RNT-0794,CUST-1763,Gurugram,Bed,Single Bed with Storage,2025-09-11,9,650,1300,active,Instagram
+RNT-0795,CUST-0539,Bengaluru,Dining,4-Seater Dining Set,2025-09-12,6,700,2100,active,Google Ads
+RNT-0796,CUST-1313,Mumbai, appliance ,43-inch Smart TV,2025-09-12,24,1100,3300,active,Organic Search
+RNT-0797,CUST-1351,Gurugram,Bed,King Size Bed,2025-09-12,18,1500,4500,active,Instagram
+RNT-0798,CUST-1363,Gurugram,Bed,Single Bed with Storage,2025-09-13,3,950,2800,active,Google Ads
+RNT-0799,CUST-0310,Mumbai,Bed,Single Bed with Storage,2025-09-13,18,800,2400,overdue,Partner
+RNT-0800,CUST-0247,Mumbai,Sofa,2-Seater Sofa,2025-09-13,24,1150,3400,active,Organic Search
+RNT-0801,CUST-1538,Bengaluru,Sofa,L-Shaped Sofa,2025-09-13,3,2450,4900,active,Organic Search
+RNT-0802,CUST-1358,Mumbai,Sofa,2-Seater Sofa,2025-09-13,12,1350,1400,active,Google Ads
+RNT-0803,CUST-1375,Mumbai,Appliance,43-inch Smart TV,2025-09-13,9,850,1700,active,Google Ads
+RNT-0804,CUST-0077,Bengaluru,Workstation,Ergonomic Chair,2025-09-13,3,700,700,active,Direct
+RNT-0805,CUST-0660,Delhi,Sofa,L-Shaped Sofa,2025-09-13,12,2600,5200,active,Organic Search
+RNT-0806,CUST-0792,Gurugram,Appliance,43-inch Smart TV,2025-09-13,9,1100,3300,active,Instagram
+RNT-0807,CUST-1215,Hyderabad,Sofa,3-Seater Fabric Sofa,2025-09-13,6,1650,3300,overdue,Organic Search
+RNT-0808,CUST-0050,Bengaluru,Appliance,Split AC 1.5 Ton,2025-09-14,6,2100,6300,active,Direct
+RNT-0809,CUST-1691,Mumbai,Dining,4-Seater Dining Set,2025-09-14,9,700,1400,active,Organic Search
+RNT-0810,CUST-0341,Mumbai,Appliance,Double Door Refrigerator,2025-09-14,6,1100,2200,active,Organic Search
+RNT-0811,CUST-0303,Jaipur,Dining,4-Seater Dining Set,2025-09-14,12,900,1800,active,Google Ads
+RNT-0812,CUST-0426,Delhi,Wardrobe,3-Door Wardrobe,2025-09-15,12,1250,2500,active,Google Ads
+RNT-0813,CUST-0440,Jaipur,Appliance,Split AC 1.5 Ton,2025-09-15,3,1900,3800,active,Direct
+RNT-0814,CUST-1148,Gurugram,Sofa,2-Seater Sofa,2025-09-15,18,1300,2600,active,Google Ads
+RNT-0815,CUST-1354,Mumbai,Appliance,43-inch Smart TV,2025-09-16,12,900,1800,active,Instagram
+RNT-0816,CUST-0123,Gurugram,Appliance,43-inch Smart TV,2025-09-16,12,1150,2300,active,Organic Search
+RNT-0817,CUST-0250,Hyderabad,Sofa,3-Seater Fabric Sofa,2025-09-16,18,1700,3400,active,Instagram
+RNT-0818,CUST-0013,Gurugram,Appliance,43-inch Smart TV,2025-09-17,12,950,1000,active,Referral
+RNT-0819,CUST-0267,Delhi,Wardrobe,2-Door Wardrobe,2025-09-17,12,950,2800,active,Google Ads
+RNT-0820,CUST-1532,Bengaluru,Sofa,L-Shaped Sofa,2025-09-17,24,1950,5800,active,Google Ads
+RNT-0821,CUST-0893,pune,Appliance,Front Load Washing Machine,2025-09-17,3,800,1600,active,Instagram
+RNT-0822,CUST-0450,Mumbai,Bed,King Size Bed,2025-09-17,9,1950,5800,active,Google Ads
+RNT-0823,CUST-1240,Gurugram,Sofa,L-Shaped Sofa,2025-09-17,6,2350,7000,active,Instagram
+RNT-0824,CUST-0720,Hyderabad,Appliance,Double Door Refrigerator,2025-09-18,18,1000,3000,active,Organic Search
+RNT-0825,CUST-0066,Pune,Appliance,43-inch Smart TV,2025-09-19,12,1050,3200,active,Organic Search
+RNT-0826,CUST-1130,Delhi,Bed,King Size Bed,2025-09-19,12,1250,1200,active,Instagram
+RNT-0827,CUST-0184,Mumbai,Appliance,Front Load Washing Machine,2025-09-19,12,1100,2200,active,Instagram
+RNT-0828,CUST-0230,Jaipur,Sofa,2-Seater Sofa,2025-09-19,9,950,1900,active,Organic Search
+RNT-0829,CUST-1327,Pune,Sofa,L-Shaped Sofa,2025-09-19,3,1800,3600,active,Referral
+RNT-0830,CUST-1251,Gurugram,Workstation,Study Table and Chair,2025-09-19,12,500,500,active,Organic Search
+RNT-0831,CUST-0349,Gurugram,Wardrobe,3-Door Wardrobe,2025-09-20,6,850,1700,active,Instagram
+RNT-0832,CUST-0874,Pune,Sofa,L-Shaped Sofa,2025-09-20,3,1650,1600,active,Referral
+RNT-0833,CUST-0016,Delhi,Sofa,2-Seater Sofa,2025-09-20,18,1300,1300,active,Google Ads
+RNT-0834,CUST-1584,Gurugram,Appliance,Split AC 1.5 Ton,2025-09-20,18,2050,2000,overdue,Organic Search
+RNT-0835,CUST-1223,Mumbai,Dining,6-Seater Dining Set,2025-09-20,3,1000,2000,active,Partner
+RNT-0836,CUST-0036,Hyderabad,Appliance,Front Load Washing Machine,2025-09-21,18,1100,2200,active,Organic Search
+RNT-0837,CUST-1408,Bengaluru,Appliance,Split AC 1.5 Ton,2025-09-21,6,1850,3700,active,Organic Search
+RNT-0838,CUST-0775,Delhi,Bed,Single Bed with Storage,2025-09-21,9,600,1800,active,Google Ads
+RNT-0839,CUST-0295,Pune,Bed,Queen Size Bed,2025-09-21,6,1100,2200,active,Organic Search
+RNT-0840,CUST-0444,Bengaluru,Workstation,Study Table and Chair,2025-09-21,12,550,1600,active,Organic Search
+RNT-0841,CUST-0101,Mumbai,Sofa,L-Shaped Sofa,2025-09-22,9,2250,4500,active,Partner
+RNT-0842,CUST-1107,Gurugram,Appliance,Double Door Refrigerator,2025-09-22,9,1650,3300,active,Direct
+RNT-0843,CUST-0221,Gurugram,Bed,King Size Bed,2025-09-22,6,1300,1300,active,Instagram
+RNT-0844,CUST-0121,Gurugram,Sofa,2-Seater Sofa,2025-09-22,12,950,1000,active,Google Ads
+RNT-0845,CUST-0558,Gurugram,Appliance,43-inch Smart TV,2025-09-22,3,950,1900,active,Organic Search
+RNT-0846,CUST-0181,BENGALURU,Bed,King Size Bed,2025-09-22,18,1600,3200,active,Google Ads
+RNT-0847,CUST-1094,Delhi,Appliance,43-inch Smart TV,2025-09-22,12,950,1900,active,Partner
+RNT-0848,CUST-0991,Gurugram,Bed,King Size Bed,2025-09-23,12,1900,1900,active,Google Ads
+RNT-0849,CUST-0161,Delhi,Bed,Single Bed with Storage,2025-09-23,12,900,1800,active,Direct
+RNT-0850,CUST-0760,Gurugram,Appliance,Split AC 1.5 Ton,2025-09-23,12,2300,2300,active,Instagram
+RNT-0851,CUST-0630,gurugram,Appliance,Split AC 1.5 Ton,2025-09-23,6,2250,4500,active,Organic Search
+RNT-0852,CUST-0057,Hyderabad,Workstation,Ergonomic Chair,2025-09-23,6,550,1100,active,Organic Search
+RNT-0853,CUST-0156,Gurugram,Appliance,Front Load Washing Machine,2025-09-23,12,1000,1000,active,Direct
+RNT-0854,CUST-0572,Bengaluru,Bed,King Size Bed,2025-09-24,12,1750,3500,active,Organic Search
+RNT-0855,CUST-1338,Gurugram,Wardrobe,2-Door Wardrobe,2025-09-24,6,750,1500,active,Organic Search
+RNT-0856,CUST-0752,Bengaluru,Sofa,3-Seater Fabric Sofa,2025-09-24,12,1600,1600,active,Partner
+RNT-0857,CUST-0653,Bengaluru,Dining,4-Seater Dining Set,2025-09-25,6,800,2400,active,Google Ads
+RNT-0858,CUST-1421,Gurugram,Workstation,Ergonomic Chair,2025-09-25,6,650,1300,active,Organic Search
+RNT-0859,CUST-1015,Gurugram,Bed,Queen Size Bed,2025-09-25,9,1300,2600,active,Organic Search
+RNT-0860,CUST-1066,Gurugram,Sofa,3-Seater Fabric Sofa,2025-09-25,6,1750,1800,active,Google Ads
+RNT-0861,CUST-1285,Gurugram,Bed,Single Bed with Storage,2025-09-26,9,950,1900,active,Google Ads
+RNT-0862,CUST-0153,Delhi,Wardrobe,2-Door Wardrobe,2025-09-26,6,550,1100,active,Direct
+RNT-0863,CUST-0942,Mumbai,Bed,King Size Bed,2025-09-26,3,1950,3900,active,Direct
+RNT-0864,CUST-1491,Pune,Appliance,Double Door Refrigerator,2025-09-26,3,900,900,active,Organic Search
+RNT-0865,CUST-0578,Gurugram,Wardrobe,3-Door Wardrobe,2025-09-26,9,1200,2400,active,Partner
+RNT-0866,CUST-0155,Hyderabad,Wardrobe,3-Door Wardrobe,2025-09-27,6,700,1400,active,Direct
+RNT-0867,CUST-0152,Gurugram,Bed,Queen Size Bed,2025-09-28,24,1550,3100,active,Organic Search
+RNT-0868,CUST-1075,Jaipur,Sofa,2-Seater Sofa,2025-09-28,9,1100,2200,active,Organic Search
+RNT-0869,CUST-1499,Delhi,Appliance,Double Door Refrigerator,2025-09-28,9,1150,2300,active,Organic Search
+RNT-0870,CUST-1201,Gurugram,Appliance,Front Load Washing Machine,2025-09-28,9,1100,1100,active,Organic Search
+RNT-0871,CUST-0096,Hyderabad,Bed,Queen Size Bed,2025-09-28,18,1050,2100,active,Instagram
+RNT-0872,CUST-0866,Delhi,Bed,King Size Bed,2025-09-28,18,1850,5600,overdue,Referral
+RNT-0873,CUST-1184,Mumbai,Bed,King Size Bed,2025-10-01,12,1550,3100,active,Organic Search
+RNT-0874,CUST-1083,Gurugram,Appliance,43-inch Smart TV,2025-10-01,12,1050,2100,active,Referral
+RNT-0875,CUST-0302,Hyderabad,Sofa,2-Seater Sofa,2025-10-01,12,1100,2200,active,Organic Search
+RNT-0876,CUST-0521,Gurugram,Appliance,Split AC 1.5 Ton,2025-10-01,18,1550,3100,active,Organic Search
+RNT-0877,CUST-0925,Mumbai,Bed,King Size Bed,2025-10-01,6,1450,1400,active,Organic Search
+RNT-0878,CUST-0105,Gurugram,Sofa,2-Seater Sofa,2025-10-01,12,1300,2600,active,Organic Search
+RNT-0879,CUST-1362,Delhi,Bed,Single Bed with Storage,2025-10-01,3,600,1200,active,Instagram
+RNT-0880,CUST-1699, Bengaluru ,Sofa,2-Seater Sofa,2025-10-01,6,1050,1000,active,Referral
+RNT-0881,CUST-1718,Gurugram,Dining,4-Seater Dining Set,2025-10-02,3,1200,2400,active,Organic Search
+RNT-0882,CUST-0570,Gurugram,Sofa,3-Seater Fabric Sofa,2025-10-02,12,1400,2800,active,Instagram
+RNT-0883,CUST-1346,Pune,Wardrobe,3-Door Wardrobe,2025-10-02,9,950,2800,active,Referral
+RNT-0884,CUST-1012,Pune,Wardrobe,3-Door Wardrobe,2025-10-02,9,800,2400,active,Instagram
+RNT-0885,CUST-0050,Mumbai,Sofa,L-Shaped Sofa,2025-10-02,6,2500,5000,active,Google Ads
+RNT-0886,CUST-1192,Bengaluru,Bed,Single Bed with Storage,2025-10-03,3,950,2800,active,Instagram
+RNT-0887,CUST-0089,Bengaluru,Sofa,2-Seater Sofa,2025-10-03,12,950,1900,active,Google Ads
+RNT-0888,CUST-1637,Gurugram,Workstation,Study Table and Chair,2025-10-03,12,650,600,active,Organic Search
+RNT-0889,CUST-0891,Bengaluru,Dining,4-Seater Dining Set,2025-10-04,3,750,1500,active,Google Ads
+RNT-0890,CUST-0207,Bengaluru,Sofa,2-Seater Sofa,2025-10-04,6,850,1700,active,Referral
+RNT-0891,CUST-1696, Bengaluru ,Sofa,3-Seater Fabric Sofa,2025-10-04,24,1750,3500,active,Instagram
+RNT-0892,CUST-0201,Bengaluru,Appliance,Front Load Washing Machine,2025-10-04,24,1400,2800,overdue,Google Ads
+RNT-0893,CUST-1417,Hyderabad,Workstation,Ergonomic Chair,2025-10-04,12,400,800,active,Organic Search
+RNT-0894,CUST-0155,Pune,Appliance,Front Load Washing Machine,2025-10-05,9,850,2600,active,Google Ads
+RNT-0895,CUST-0277,Bengaluru,Sofa,3-Seater Fabric Sofa,2025-10-05,6,1700,5100,active,Referral
+RNT-0896,CUST-0213,Delhi,Sofa,L-Shaped Sofa,2025-10-05,18,1850,3700,active,Direct
+RNT-0897,CUST-0341,Bengaluru,Dining,6-Seater Dining Set,2025-10-05,12,1200,2400,active,Organic Search
+RNT-0898,CUST-0163,Delhi,Wardrobe,3-Door Wardrobe,2025-10-05,18,750,1500,active,Referral
+RNT-0899,CUST-1143,Gurugram,Workstation,Ergonomic Chair,2025-10-05,9,700,700,active,Organic Search
+RNT-0900,CUST-0805,Mumbai,Bed,Single Bed with Storage,2025-10-05,18,650,1300,active,Organic Search
+RNT-0901,CUST-0241,Bengaluru,Dining,6-Seater Dining Set,2025-10-06,3,1100,2200,active,Instagram
+RNT-0902,CUST-0208,Gurugram,Workstation,Study Table and Chair,2025-10-06,6,700,2100,active,Referral
+RNT-0903,CUST-1244,Bengaluru,Dining,4-Seater Dining Set,2025-10-07,6,900,2700,active,Direct
+RNT-0904,CUST-0865,Pune,Appliance,Double Door Refrigerator,2025-10-07,24,1000,1000,active,Organic Search
+RNT-0905,CUST-0331,Pune,Sofa,3-Seater Fabric Sofa,2025-10-07,6,1400,2800,active,Organic Search
+RNT-0906,CUST-1286,Delhi,Appliance,Front Load Washing Machine,2025-10-07,6,1300,2600,active,Partner
+RNT-0907,CUST-1294,Delhi,Bed,Queen Size Bed,2025-10-07,9,1550,3100,active,Instagram
+RNT-0908,CUST-0007,Mumbai,Wardrobe,3-Door Wardrobe,2025-10-07,18,850,800,active,Partner
+RNT-0909,CUST-1482,Mumbai,Sofa,3-Seater Fabric Sofa,2025-10-08,6,1800,3600,active,Organic Search
+RNT-0910,CUST-1780,Bengaluru,Bed,Single Bed with Storage,2025-10-08,12,800,1600,active,Partner
+RNT-0911,CUST-1765,Delhi,Sofa,3-Seater Fabric Sofa,2025-10-08,12,1150,2300,active,Google Ads
+RNT-0912,CUST-1157,pune,Sofa,2-Seater Sofa,2025-10-08,6,1200,1200,active,Instagram
+RNT-0913,CUST-1362,Pune,Appliance,Split AC 1.5 Ton,2025-10-08,24,1500,1500,active,Instagram
+RNT-0914,CUST-0462,Gurugram,Dining,6-Seater Dining Set,2025-10-08,9,1100,3300,active,Instagram
+RNT-0915,CUST-1231,Bengaluru,Appliance,Front Load Washing Machine,2025-10-08,24,1000,3000,active,Direct
+RNT-0916,CUST-1751,Gurugram,Bed,Queen Size Bed,2025-10-08,18,1600,3200,active,Instagram
+RNT-0917,CUST-1117,Mumbai,Sofa,L-Shaped Sofa,2025-10-09,6,2300,4600,active,Google Ads
+RNT-0918,CUST-0565,Delhi,Appliance,43-inch Smart TV,2025-10-09,6,1250,2500,active,Google Ads
+RNT-0919,CUST-0148,Bengaluru,Appliance,Split AC 1.5 Ton,2025-10-09,18,2000,6000,active,Organic Search
+RNT-0920,CUST-0702,Pune,Appliance,Split AC 1.5 Ton,2025-10-09,6,1950,5800,active,Instagram
+RNT-0921,CUST-0190,Jaipur,Appliance,Double Door Refrigerator,2025-10-09,3,1450,2900,active,Direct
+RNT-0922,CUST-1104,Gurugram,Appliance,Front Load Washing Machine,2025-10-10,9,1450,2900,active,Organic Search
+RNT-0923,CUST-0237,Gurugram,Workstation,Study Table and Chair,2025-10-10,9,750,1500,active,Partner
+RNT-0924,CUST-0343,Pune,Bed,Queen Size Bed,2025-10-10,12,1050,2100,active,Google Ads
+RNT-0925,CUST-1500,Hyderabad,Workstation,Study Table and Chair,2025-10-10,12,750,800,active,Instagram
+RNT-0926,CUST-0758,Delhi,Bed,King Size Bed,2025-10-10,18,1450,2900,active,Referral
+RNT-0927,CUST-0240,Mumbai,Bed,Queen Size Bed,2025-10-10,6,1300,1300,active,Google Ads
+RNT-0928,CUST-1591,Bengaluru,Workstation,Study Table and Chair,2025-10-10,24,450,900,active,Instagram
+RNT-0929,CUST-1396,Bengaluru,Workstation,Study Table and Chair,2025-10-10,12,400,800,active,Organic Search
+RNT-0930,CUST-0841,Pune,Appliance,Double Door Refrigerator,2025-10-11,9,1100,2200,active,Organic Search
+RNT-0931,CUST-1477,Gurugram,Workstation,Ergonomic Chair,2025-10-11,9,350,400,active,Google Ads
+RNT-0932,CUST-0569,Bengaluru,Bed,Single Bed with Storage,2025-10-11,9,650,1300,active,Google Ads
+RNT-0933,CUST-0399,Gurugram,Bed,Single Bed with Storage,2025-10-11,6,1000,1000,active,Google Ads
+RNT-0934,CUST-1734,Bengaluru,Wardrobe,2-Door Wardrobe,2025-10-11,6,800,1600,active,Partner
+RNT-0935,CUST-1245,Hyderabad,Workstation,Study Table and Chair,2025-10-11,12,700,1400,active,Referral
+RNT-0936,CUST-0728,Mumbai,Sofa,L-Shaped Sofa,2025-10-11,9,2350,7000,active,Google Ads
+RNT-0937,CUST-0954,PUNE,Bed,Single Bed with Storage,2025-10-12,18,850,1700,active,Organic Search
+RNT-0938,CUST-1423,Pune,Sofa,L-Shaped Sofa,2025-10-12,24,1700,3400,active,Partner
+RNT-0939,CUST-0315,Mumbai,Appliance,Split AC 1.5 Ton,2025-10-12,9,2000,4000,active,Google Ads
+RNT-0940,CUST-0239, Gurugram ,Dining,6-Seater Dining Set,2025-10-12,12,1350,1400,active,Instagram
+RNT-0941,CUST-0203,Pune,Sofa,3-Seater Fabric Sofa,2025-10-13,6,1300,3900,active,Referral
+RNT-0942,CUST-0296,Bengaluru,Dining,4-Seater Dining Set,2025-10-13,6,1150,3400,active,Google Ads
+RNT-0943,CUST-0692,Mumbai,Sofa,L-Shaped Sofa,2025-10-13,24,2450,7400,active,Google Ads
+RNT-0944,CUST-1173,Delhi,Sofa,L-Shaped Sofa,2025-10-14,12,2500,5000,active,Organic Search
+RNT-0945,CUST-0660,Gurugram,Sofa,2-Seater Sofa,2025-10-14,3,1000,1000,overdue,Google Ads
+RNT-0946,CUST-0243,Bengaluru,Workstation,Ergonomic Chair,2025-10-14,9,650,1300,active,Instagram
+RNT-0947,CUST-0363,Hyderabad,Wardrobe,2-Door Wardrobe,2025-10-14,24,550,1600,active,Referral
+RNT-0948,CUST-1733,Bengaluru,Workstation,Ergonomic Chair,2025-10-14,18,400,800,active,Google Ads
+RNT-0949,CUST-1117,Jaipur,Bed,King Size Bed,2025-10-15,24,1350,2700,active,Referral
+RNT-0950,CUST-0814,Delhi,Workstation,Study Table and Chair,2025-10-15,9,700,2100,active,Google Ads
+RNT-0951,CUST-1382,Mumbai,Wardrobe,3-Door Wardrobe,2025-10-15,12,850,800,active,Referral
+RNT-0952,CUST-1099,Jaipur,Dining,6-Seater Dining Set,2025-10-15,6,1050,1000,active,Organic Search
+RNT-0953,CUST-0245,Gurugram,Bed,Single Bed with Storage,2025-10-15,12,600,1800,active,Referral
+RNT-0954,CUST-1364,Hyderabad,Sofa,2-Seater Sofa,2025-10-16,6,1350,2700,active,Google Ads
+RNT-0955,CUST-0650,Mumbai,Appliance,Double Door Refrigerator,2025-10-16,9,1700,5100,overdue,Organic Search
+RNT-0956,CUST-1542,Delhi,Sofa,L-Shaped Sofa,2025-10-17,6,2300,2300,active,Organic Search
+RNT-0957,CUST-0224,Delhi,Wardrobe,2-Door Wardrobe,2025-10-17,24,700,700,active,Organic Search
+RNT-0958,CUST-1481,Bengaluru,Bed,Single Bed with Storage,2025-10-17,18,1000,3000,active,Instagram
+RNT-0959,CUST-0020,Gurugram,Dining,6-Seater Dining Set,2025-10-17,12,1700,3400,active,Google Ads
+RNT-0960,CUST-1096,Delhi,Appliance,Front Load Washing Machine,2025-10-18,6,1300,2600,active,Google Ads
+RNT-0961,CUST-1447,Pune,Bed,Queen Size Bed,2025-10-18,12,1050,1000,active,Google Ads
+RNT-0962,CUST-0956,Bengaluru,Workstation,Ergonomic Chair,2025-10-18,6,650,1300,active,Organic Search
+RNT-0963,CUST-0167,Delhi,Dining,6-Seater Dining Set,2025-10-18,12,1050,2100,active,Instagram
+RNT-0964,CUST-0965,Pune,Wardrobe,2-Door Wardrobe,2025-10-18,12,800,1600,active,Organic Search
+RNT-0965,CUST-0142,Gurugram,Appliance,Front Load Washing Machine,2025-10-19,9,1350,2700,active,Partner
+RNT-0966,CUST-1163,Bengaluru,Bed,Queen Size Bed,2025-10-19,6,950,1000,active,Google Ads
+RNT-0967,CUST-0597,Pune,Appliance,Double Door Refrigerator,2025-10-19,3,1250,2500,active,Instagram
+RNT-0968,CUST-0869,Pune,Bed,Queen Size Bed,2025-10-19,3,1000,2000,active,Organic Search
+RNT-0969,CUST-0369,Gurugram,Appliance,Double Door Refrigerator,2025-10-19,9,1550,3100,active,Google Ads
+RNT-0970,CUST-1140,Delhi,Appliance,43-inch Smart TV,2025-10-19,24,1050,2100,overdue,Google Ads
+RNT-0971,CUST-0165,Mumbai,Sofa,2-Seater Sofa,2025-10-19,12,1000,3000,overdue,Google Ads
+RNT-0972,CUST-0715,Mumbai,Sofa,L-Shaped Sofa,2025-10-20,3,2300,6900,active,Partner
+RNT-0973,CUST-0112,Pune,Sofa,3-Seater Fabric Sofa,2025-10-20,6,1800,1800,active,Organic Search
+RNT-0974,CUST-0708,Delhi,Appliance,Front Load Washing Machine,2025-10-20,9,1100,1100,active,Google Ads
+RNT-0975,CUST-0945,Delhi,Sofa,3-Seater Fabric Sofa,2025-10-21,6,1650,3300,active,Partner
+RNT-0976,CUST-0681,Pune,Sofa,2-Seater Sofa,2025-10-21,12,1000,3000,active,Organic Search
+RNT-0977,CUST-0102,Delhi,Appliance,Double Door Refrigerator,2025-10-21,6,1200,2400,active,Organic Search
+RNT-0978,CUST-0917,Pune,Dining,6-Seater Dining Set,2025-10-22,3,1100,3300,active,Instagram
+RNT-0979,CUST-0096,Bengaluru,Bed,Single Bed with Storage,2025-10-22,12,950,1900,active,Organic Search
+RNT-0980,CUST-0111,Bengaluru,Workstation,Ergonomic Chair,2025-10-22,3,650,600,active,Google Ads
+RNT-0981,CUST-0118,Delhi,Appliance,Split AC 1.5 Ton,2025-10-23,9,2050,4100,active,Google Ads
+RNT-0982,CUST-1430,Gurugram,Wardrobe,3-Door Wardrobe,2025-10-23,9,1050,1000,active,Direct
+RNT-0983,CUST-1416,Pune,Wardrobe,3-Door Wardrobe,2025-10-23,6,950,2800,active,Instagram
+RNT-0984,CUST-1424,Pune,Appliance,43-inch Smart TV,2025-10-23,18,750,1500,active,Google Ads
+RNT-0985,CUST-0375,Delhi,Wardrobe,2-Door Wardrobe,2025-10-24,9,700,1400,active,Instagram
+RNT-0986,CUST-0887,Gurugram,Wardrobe,3-Door Wardrobe,2025-10-24,3,750,1500,active,Google Ads
+RNT-0987,CUST-0959,Bengaluru,Sofa,3-Seater Fabric Sofa,2025-10-24,24,1650,3300,active,Google Ads
+RNT-0988,CUST-0373,Gurugram,Sofa,L-Shaped Sofa,2025-10-25,12,2600,5200,active,Referral
+RNT-0989,CUST-0057,Pune,Sofa,3-Seater Fabric Sofa,2025-10-25,9,1300,1300,active,Instagram
+RNT-0990,CUST-1398,Hyderabad,Bed,Queen Size Bed,2025-10-25,6,1250,1200,active,Instagram
+RNT-0991,CUST-0437,Pune,Appliance,Front Load Washing Machine,2025-10-25,3,1100,3300,active,Google Ads
+RNT-0992,CUST-1674,Mumbai,Wardrobe,2-Door Wardrobe,2025-10-25,18,600,1800,active,Google Ads
+RNT-0993,CUST-0158,Pune,Sofa,3-Seater Fabric Sofa,2025-10-25,12,1100,3300,active,Organic Search
+RNT-0994,CUST-0404,Delhi,Sofa,L-Shaped Sofa,2025-10-26,12,2250,2200,active,Instagram
+RNT-0995,CUST-1618,Pune,Sofa,3-Seater Fabric Sofa,2025-10-26,12,1350,4000,active,Google Ads
+RNT-0996,CUST-0614,Bengaluru,Sofa,L-Shaped Sofa,2025-10-26,18,1700,3400,active,Referral
+RNT-0997,CUST-0861,Gurugram,Workstation,Study Table and Chair,2025-10-26,6,700,2100,active,Referral
+RNT-0998,CUST-0344,Gurugram,Dining,4-Seater Dining Set,2025-10-26,24,800,1600,active,Referral
+RNT-0999,CUST-1471,Gurugram,Wardrobe,3-Door Wardrobe,2025-10-26,9,1300,2600,overdue,Organic Search
+RNT-1000,CUST-0138,Mumbai,Wardrobe,3-Door Wardrobe,2025-10-26,6,1300,1300,active,Instagram
+RNT-1001,CUST-0943,Delhi,Dining,6-Seater Dining Set,2025-10-27,9,1150,3400,active,Direct
+RNT-1002,CUST-0966,Gurugram,Dining,6-Seater Dining Set,2025-10-27,12,1150,1200,active,Organic Search
+RNT-1003,CUST-0852,Gurugram,Sofa,3-Seater Fabric Sofa,2025-10-27,9,1300,2600,active,Organic Search
+RNT-1004,CUST-1091,Pune,Sofa,L-Shaped Sofa,2025-10-27,6,2250,6800,active,Partner
+RNT-1005,CUST-0090,GURUGRAM, sofa ,2-Seater Sofa,2025-10-27,12,1050,3200,active,Google Ads
+RNT-1006,CUST-0486,Delhi,Bed,Single Bed with Storage,2025-10-27,6,650,1300,active,Instagram
+RNT-1007,CUST-1222,Gurugram,Sofa,3-Seater Fabric Sofa,2025-10-27,12,1500,1500,active,Organic Search
+RNT-1008,CUST-0087,Gurugram,Sofa,2-Seater Sofa,2025-10-27,3,1200,2400,active,Google Ads
+RNT-1009,CUST-1586,Delhi,Workstation,Ergonomic Chair,2025-10-28,18,550,1100,active,Referral
+RNT-1010,CUST-1459,Pune,Sofa,3-Seater Fabric Sofa,2025-10-28,3,1200,3600,active,Partner
+RNT-1011,CUST-1417,Bengaluru,Sofa,3-Seater Fabric Sofa,2025-10-28,12,1300,2600,active,Google Ads
+RNT-1012,CUST-1280,Jaipur,Wardrobe,3-Door Wardrobe,2025-10-28,18,1300,3900,active,Direct
+RNT-1013,CUST-1377,Delhi,Appliance,Split AC 1.5 Ton,2025-10-28,3,1550,1600,active,Partner
+RNT-1014,CUST-0750,Mumbai,Sofa,L-Shaped Sofa,2025-11-01,6,2200,6600,active,Referral
+RNT-1015,CUST-1260,Hyderabad,Sofa,3-Seater Fabric Sofa,2025-11-01,6,1550,3100,active,Direct
+RNT-1016,CUST-1480,Gurugram, appliance ,43-inch Smart TV,2025-11-01,24,1000,2000,active,Organic Search
+RNT-1017,CUST-0063,Mumbai,Bed,Single Bed with Storage,2025-11-01,12,1000,2000,active,Organic Search
+RNT-1018,CUST-0150,Jaipur,Wardrobe,3-Door Wardrobe,2025-11-02,9,850,1700,active,Direct
+RNT-1019,CUST-1162,Delhi,Sofa,2-Seater Sofa,2025-11-02,18,1100,2200,active,Organic Search
+RNT-1020,CUST-1025,Mumbai,Sofa,3-Seater Fabric Sofa,2025-11-03,24,1800,1800,active,Organic Search
+RNT-1021,CUST-0796,Hyderabad,Workstation,Study Table and Chair,2025-11-03,12,550,1600,active,Referral
+RNT-1022,CUST-0130,Mumbai,Sofa,L-Shaped Sofa,2025-11-03,3,1700,3400,active,Organic Search
+RNT-1023,CUST-0785,Gurugram,Appliance,Split AC 1.5 Ton,2025-11-04,12,2100,4200,active,Referral
+RNT-1024,CUST-0991,Gurugram, sofa ,L-Shaped Sofa,2025-11-04,12,2050,4100,active,Partner
+RNT-1025,CUST-0166,Gurugram,Dining,6-Seater Dining Set,2025-11-04,3,1400,1400,active,Organic Search
+RNT-1026,CUST-0552,Bengaluru,Bed,Single Bed with Storage,2025-11-04,12,750,1500,active,Direct
+RNT-1027,CUST-0854,Pune,Wardrobe,2-Door Wardrobe,2025-11-04,24,950,1900,active,Google Ads
+RNT-1028,CUST-1581,Mumbai,Sofa,3-Seater Fabric Sofa,2025-11-05,3,1900,3800,active,Organic Search
+RNT-1029,CUST-0637,Delhi,Sofa,L-Shaped Sofa,2025-11-05,12,1700,3400,active,Partner
+RNT-1030,CUST-1706,Delhi, workstation ,Study Table and Chair,2025-11-05,3,650,2000,active,Google Ads
+RNT-1031,CUST-1433,Mumbai,Workstation,Ergonomic Chair,2025-11-05,3,650,1300,active,Partner
+RNT-1032,CUST-0112,Delhi,Bed,King Size Bed,2025-11-06,6,1400,2800,active,Partner
+RNT-1033,CUST-0985,Hyderabad,Wardrobe,3-Door Wardrobe,2025-11-06,12,1100,2200,active,Organic Search
+RNT-1034,CUST-0378,Delhi,Appliance,Front Load Washing Machine,2025-11-06,9,1050,1000,overdue,Direct
+RNT-1035,CUST-0593,Mumbai,Workstation,Ergonomic Chair,2025-11-06,18,650,1300,active,Direct
+RNT-1036,CUST-1211,Bengaluru,Appliance,43-inch Smart TV,2025-11-07,6,1150,1200,overdue,Instagram
+RNT-1037,CUST-1129,Hyderabad,Sofa,2-Seater Sofa,2025-11-07,12,950,1000,active,Google Ads
+RNT-1038,CUST-0034,Mumbai,Appliance,Double Door Refrigerator,2025-11-07,6,1250,3800,active,Google Ads
+RNT-1039,CUST-1360,Pune,Dining,4-Seater Dining Set,2025-11-07,9,850,1700,active,Instagram
+RNT-1040,CUST-1402,Gurugram,Sofa,2-Seater Sofa,2025-11-07,3,800,1600,active,Organic Search
+RNT-1041,CUST-0940,Jaipur,Sofa,2-Seater Sofa,2025-11-07,6,1250,2500,active,Referral
+RNT-1042,CUST-1340,Gurugram,Bed,Single Bed with Storage,2025-11-07,12,650,600,active,Partner
+RNT-1043,CUST-1307,Gurugram,Bed,Queen Size Bed,2025-11-08,9,1300,3900,active,Google Ads
+RNT-1044,CUST-0191,Delhi,Sofa,2-Seater Sofa,2025-11-08,12,1150,1200,active,Google Ads
+RNT-1045,CUST-1272,Pune,Appliance,43-inch Smart TV,2025-11-08,12,1000,2000,active,Google Ads
+RNT-1046,CUST-0324,Jaipur,Sofa,3-Seater Fabric Sofa,2025-11-08,6,1350,2700,active,Organic Search
+RNT-1047,CUST-0902,Bengaluru,Bed,Queen Size Bed,2025-11-09,12,1000,2000,active,Organic Search
+RNT-1048,CUST-1112,Bengaluru,Sofa,3-Seater Fabric Sofa,2025-11-09,24,1300,2600,active,Google Ads
+RNT-1049,CUST-0774,Jaipur,Sofa,3-Seater Fabric Sofa,2025-11-09,24,1550,4600,active,Partner
+RNT-1050,CUST-1318,Mumbai,Appliance,Front Load Washing Machine,2025-11-10,12,1350,4000,active,Direct
+RNT-1051,CUST-1112,Gurugram,Sofa,2-Seater Sofa,2025-11-10,6,900,900,active,Organic Search
+RNT-1052,CUST-1362,Delhi,Appliance,Double Door Refrigerator,2025-11-10,18,1200,2400,active,Organic Search
+RNT-1053,CUST-0230,Hyderabad,Sofa,2-Seater Sofa,2025-11-10,9,1100,3300,active,Organic Search
+RNT-1054,CUST-0196,Mumbai,Bed,Queen Size Bed,2025-11-10,6,1350,4000,active,Partner
+RNT-1055,CUST-1170,Bengaluru,Appliance,Double Door Refrigerator,2025-11-10,3,1350,2700,active,Instagram
+RNT-1056,CUST-1709,Gurugram,Wardrobe,3-Door Wardrobe,2025-11-11,6,1100,2200,active,Google Ads
+RNT-1057,CUST-0141,Gurugram,Bed,Single Bed with Storage,2025-11-11,6,1100,2200,active,Referral
+RNT-1058,CUST-1441,Pune,Sofa,L-Shaped Sofa,2025-11-11,6,2150,4300,active,Organic Search
+RNT-1059,CUST-1789,Delhi,Workstation,Study Table and Chair,2025-11-12,24,600,600,active,Organic Search
+RNT-1060,CUST-0720,Jaipur,Dining,6-Seater Dining Set,2025-11-12,3,1450,2900,active,Instagram
+RNT-1061,CUST-0438,Delhi,Bed,King Size Bed,2025-11-13,12,2000,2000,active,Instagram
+RNT-1062,CUST-0237,Gurugram,Appliance,43-inch Smart TV,2025-11-13,9,950,1000,overdue,Partner
+RNT-1063,CUST-0182,Gurugram,Bed,King Size Bed,2025-11-14,6,1350,4000,overdue,Referral
+RNT-1064,CUST-0846,Hyderabad,Workstation,Ergonomic Chair,2025-11-14,12,550,1600,active,Organic Search
+RNT-1065,CUST-0594,Bengaluru,Sofa,2-Seater Sofa,2025-11-14,24,850,2600,active,Instagram
+RNT-1066,CUST-1739,Bengaluru,Sofa,2-Seater Sofa,2025-11-14,6,1050,1000,active,Google Ads
+RNT-1067,CUST-0730,Delhi,Sofa,2-Seater Sofa,2025-11-14,12,900,1800,active,Google Ads
+RNT-1068,CUST-0184,Pune,Bed,Queen Size Bed,2025-11-14,3,1350,1400,active,Google Ads
+RNT-1069,CUST-0225,Gurugram,Sofa,3-Seater Fabric Sofa,2025-11-15,6,1200,2400,active,Organic Search
+RNT-1070,CUST-1040,Delhi,Dining,6-Seater Dining Set,2025-11-15,9,1450,1400,active,Google Ads
+RNT-1071,CUST-1515,Delhi,Dining,4-Seater Dining Set,2025-11-16,18,1050,2100,active,Google Ads
+RNT-1072,CUST-0979,Delhi,Appliance,Double Door Refrigerator,2025-11-16,24,1350,1400,active,Google Ads
+RNT-1073,CUST-1088,Delhi,Bed,King Size Bed,2025-11-16,6,1900,1900,active,Google Ads
+RNT-1074,CUST-0200,Bengaluru,Sofa,2-Seater Sofa,2025-11-17,18,1000,1000,active,Instagram
+RNT-1075,CUST-1235,Delhi,Bed,King Size Bed,2025-11-17,12,1750,3500,active,Referral
+RNT-1076,CUST-0490,Delhi,Workstation,Study Table and Chair,2025-11-17,12,500,1500,active,Referral
+RNT-1077,CUST-1303,Hyderabad,Sofa,L-Shaped Sofa,2025-11-18,24,2350,7000,active,Google Ads
+RNT-1078,CUST-0139,Delhi,Workstation,Ergonomic Chair,2025-11-18,12,650,600,active,Instagram
+RNT-1079,CUST-0256,Mumbai,Dining,6-Seater Dining Set,2025-11-19,3,1050,1000,overdue,Referral
+RNT-1080,CUST-0652,Mumbai,Sofa,3-Seater Fabric Sofa,2025-11-19,18,1750,5200,active,Referral
+RNT-1081,CUST-1576,Jaipur,Appliance,Split AC 1.5 Ton,2025-11-19,12,2200,4400,active,Organic Search
+RNT-1082,CUST-0603,Mumbai,Bed,Single Bed with Storage,2025-11-20,12,800,1600,active,Google Ads
+RNT-1083,CUST-0636,Gurugram,Wardrobe,2-Door Wardrobe,2025-11-20,3,850,800,active,Organic Search
+RNT-1084,CUST-0282,Bengaluru,Sofa,2-Seater Sofa,2025-11-20,9,1150,3400,active,Referral
+RNT-1085,CUST-1357,Gurugram,Dining,4-Seater Dining Set,2025-11-20,12,1050,3200,overdue,Instagram
+RNT-1086,CUST-0107,Delhi,Wardrobe,3-Door Wardrobe,2025-11-20,9,1250,1200,active,Google Ads
+RNT-1087,CUST-1535,Gurugram,Dining,6-Seater Dining Set,2025-11-20,3,1600,3200,active,Google Ads
+RNT-1088,CUST-0219,Delhi,Wardrobe,3-Door Wardrobe,2025-11-21,18,1250,2500,active,Google Ads
+RNT-1089,CUST-1631,Gurugram,Sofa,L-Shaped Sofa,2025-11-21,12,2200,6600,overdue,Partner
+RNT-1090,CUST-0065,Gurugram,Wardrobe,3-Door Wardrobe  ,2025-11-22,12,1050,2100,active,Organic Search
+RNT-1091,CUST-0166,Jaipur,Wardrobe,3-Door Wardrobe,2025-11-22,9,1050,2100,active,Organic Search
+RNT-1092,CUST-0088,Bengaluru,Bed,Single Bed with Storage,2025-11-22,18,700,700,active,Direct
+RNT-1093,CUST-0690,Jaipur,Appliance,Double Door Refrigerator,2025-11-24,12,1200,3600,active,Instagram
+RNT-1094,CUST-1381,Gurugram,Appliance,Front Load Washing Machine  ,2025-11-24,6,1050,2100,active,Organic Search
+RNT-1095,CUST-0193,Delhi,Sofa,3-Seater Fabric Sofa,2025-11-24,12,1600,3200,active,Instagram
+RNT-1096,CUST-0527,Pune,Bed,Queen Size Bed,2025-11-24,9,1300,3900,active,Instagram
+RNT-1097,CUST-1646,Gurugram,Bed,Single Bed with Storage,2025-11-24,9,850,1700,active,Instagram
+RNT-1098,CUST-0118,Mumbai,Sofa,L-Shaped Sofa,2025-11-25,6,2350,4700,active,Partner
+RNT-1099,CUST-0054,Jaipur,Appliance,Front Load Washing Machine,2025-11-26,18,1300,2600,active,Organic Search
+RNT-1100,CUST-1228,Delhi,Wardrobe,3-Door Wardrobe,2025-11-26,6,750,2200,active,Partner
+RNT-1101,CUST-0225,Mumbai,Sofa,3-Seater Fabric Sofa,2025-11-27,9,1650,3300,overdue,Instagram
+RNT-1102,CUST-0247,Jaipur,Bed,King Size Bed,2025-11-27,12,1750,1800,active,Organic Search
+RNT-1103,CUST-0092,Bengaluru,Sofa,L-Shaped Sofa,2025-11-27,18,2400,4800,active,Referral
+RNT-1104,CUST-0986,Gurugram,Bed,King Size Bed,2025-11-27,18,1450,1400,active,Instagram
+RNT-1105,CUST-1688,Pune,Dining,6-Seater Dining Set,2025-11-28,12,1550,3100,active,Organic Search
+RNT-1106,CUST-0206,Mumbai,Dining,6-Seater Dining Set,2025-11-28,9,1400,2800,active,Google Ads
+RNT-1107,CUST-0032,Bengaluru,Appliance,Double Door Refrigerator,2025-11-28,12,1450,4400,active,Google Ads
+RNT-1108,CUST-1396,Bengaluru,Sofa,3-Seater Fabric Sofa,2025-12-01,12,1350,1400,active,Google Ads
+RNT-1109,CUST-0173,Mumbai,Wardrobe,3-Door Wardrobe,2025-12-01,18,950,2800,active,Organic Search
+RNT-1110,CUST-1140,Jaipur,Wardrobe,3-Door Wardrobe,2025-12-01,9,750,800,overdue,Google Ads
+RNT-1111,CUST-1130,Gurugram,Sofa,L-Shaped Sofa,2025-12-01,9,2300,4600,active,Google Ads
+RNT-1112,CUST-0319,Gurugram,Appliance,Front Load Washing Machine,2025-12-02,18,1150,3400,active,Partner
+RNT-1113,CUST-1149,Gurugram,Workstation,Study Table and Chair,2025-12-02,9,650,600,active,Referral
+RNT-1114,CUST-0123,Gurugram,Bed,Single Bed with Storage,2025-12-03,12,1000,1000,active,Referral
+RNT-1115,CUST-0668,Gurugram,Appliance,Double Door Refrigerator,2025-12-03,18,1000,2000,active,Google Ads
+RNT-1116,CUST-1042,Hyderabad,Workstation,Study Table and Chair,2025-12-03,9,500,1000,active,Direct
+RNT-1117,CUST-0193,Pune,Sofa,L-Shaped Sofa,2025-12-03,24,2250,4500,active,Direct
+RNT-1118,CUST-0104,Delhi,Workstation,Ergonomic Chair,2025-12-04,18,500,500,overdue,Google Ads
+RNT-1119,CUST-0196,Jaipur,Sofa,3-Seater Fabric Sofa,2025-12-04,12,1850,3700,active,Instagram
+RNT-1120,CUST-1296,Bengaluru,Sofa,3-Seater Fabric Sofa,2025-12-04,9,1450,4400,active,Organic Search
+RNT-1121,CUST-1390,Delhi,Dining,6-Seater Dining Set,2025-12-05,6,1650,3300,active,Organic Search
+RNT-1122,CUST-1335,Delhi,Appliance,Front Load Washing Machine,2025-12-05,18,1500,3000,active,Organic Search
+RNT-1123,CUST-1051,Gurugram,Sofa,3-Seater Fabric Sofa,2025-12-05,9,1500,3000,active,Instagram
+RNT-1124,CUST-0112,Mumbai,Bed,King Size Bed,2025-12-05,6,1800,3600,active,Organic Search
+RNT-1125,CUST-1034,Bengaluru,Dining,4-Seater Dining Set,2025-12-05,24,1100,2200,active,Referral
+RNT-1126,CUST-0048,Mumbai,Sofa,2-Seater Sofa,2025-12-06,3,900,900,active,Organic Search
+RNT-1127,CUST-0024,Gurugram,Bed,King Size Bed,2025-12-06,3,1300,1300,active,Google Ads
+RNT-1128,CUST-1477,Mumbai,Dining,4-Seater Dining Set,2025-12-07,12,900,900,active,Organic Search
+RNT-1129,CUST-0205,Delhi,Appliance,Split AC 1.5 Ton,2025-12-07,9,2250,6800,active,Partner
+RNT-1130,CUST-0608, Jaipur ,Bed,Queen Size Bed,2025-12-07,6,1200,1200,active,Organic Search
+RNT-1131,CUST-0382,Hyderabad,Sofa,3-Seater Fabric Sofa,2025-12-07,9,1100,2200,active,Direct
+RNT-1132,CUST-1614,Gurugram,Bed,Single Bed with Storage,2025-12-07,9,850,800,active,Google Ads
+RNT-1133,CUST-0549,Bengaluru,Wardrobe,3-Door Wardrobe,2025-12-07,3,950,1900,active,Direct
+RNT-1134,CUST-0090,Jaipur,Bed,Queen Size Bed,2025-12-08,6,1000,2000,active,Referral
+RNT-1135,CUST-1564,pune,Appliance,43-inch Smart TV,2025-12-08,9,1050,3200,active,Referral
+RNT-1136,CUST-1254,Delhi,Sofa,3-Seater Fabric Sofa,2025-12-08,6,1500,1500,active,Organic Search
+RNT-1137,CUST-0279,Gurugram,Sofa,3-Seater Fabric Sofa,2025-12-08,3,1150,2300,active,Instagram
+RNT-1138,CUST-0069,Gurugram,Appliance,Double Door Refrigerator,2025-12-08,3,950,1000,active,Organic Search
+RNT-1139,CUST-1663,Bengaluru,Sofa,2-Seater Sofa,2025-12-09,24,1350,4000,active,Direct
+RNT-1140,CUST-0319,Gurugram,Sofa,2-Seater Sofa,2025-12-09,6,1000,3000,active,Instagram
+RNT-1141,CUST-0776,Mumbai,Bed,King Size Bed,2025-12-10,9,1350,1400,active,Partner
+RNT-1142,CUST-0075,Bengaluru,Appliance,Front Load Washing Machine,2025-12-10,6,1500,3000,active,Google Ads
+RNT-1143,CUST-0151,Delhi,Sofa,2-Seater Sofa,2025-12-11,12,850,1700,active,Google Ads
+RNT-1144,CUST-0690,Gurugram,Wardrobe,3-Door Wardrobe,2025-12-11,3,1300,2600,active,Organic Search
+RNT-1145,CUST-0439,Jaipur,Appliance,43-inch Smart TV,2025-12-11,12,800,2400,active,Instagram
+RNT-1146,CUST-0191,Pune,Appliance,Double Door Refrigerator,2025-12-11,3,1350,2700,overdue,Instagram
+RNT-1147,CUST-1503,Mumbai,Sofa,L-Shaped Sofa,2025-12-12,3,2450,4900,active,Partner
+RNT-1148,CUST-0901,Delhi,Sofa,3-Seater Fabric Sofa,2025-12-12,24,1200,2400,active,Organic Search
+RNT-1149,CUST-0800,Bengaluru,Bed,Single Bed with Storage,2025-12-12,9,950,1000,active,Google Ads
+RNT-1150,CUST-0929,Jaipur,Sofa,2-Seater Sofa,2025-12-12,6,1100,2200,active,Organic Search
+RNT-1151,CUST-0106,Mumbai,Bed,King Size Bed,2025-12-12,3,1350,2700,active,Direct
+RNT-1152,CUST-1542,hyderabad,Sofa,3-Seater Fabric Sofa,2025-12-13,12,1300,3900,overdue,Direct
+RNT-1153,CUST-0545,Gurugram,Sofa,3-Seater Fabric Sofa,2025-12-13,9,1750,3500,active,Google Ads
+RNT-1154,CUST-1118,Gurugram,Dining,4-Seater Dining Set,2025-12-13,12,1050,2100,active,Organic Search
+RNT-1155,CUST-0970,Gurugram,Sofa,3-Seater Fabric Sofa,2025-12-13,12,1300,2600,active,Google Ads
+RNT-1156,CUST-0958,Gurugram,Bed,King Size Bed,2025-12-13,18,1600,4800,active,Organic Search
+RNT-1157,CUST-1122,Gurugram,Workstation,Study Table and Chair,2025-12-14,12,750,800,active,Referral
+RNT-1158,CUST-0879,Gurugram,Dining,6-Seater Dining Set,2025-12-14,9,1400,1400,active,Organic Search
+RNT-1159,CUST-0504,Bengaluru,Dining,6-Seater Dining Set,2025-12-15,12,1600,4800,active,Organic Search
+RNT-1160,CUST-1749,Gurugram,Bed,Queen Size Bed,2025-12-15,6,1300,1300,active,Instagram
+RNT-1161,CUST-1179,mumbai,Wardrobe,3-Door Wardrobe,2025-12-15,12,1100,1100,active,Instagram
+RNT-1162,CUST-0411,Pune,Wardrobe,2-Door Wardrobe,2025-12-15,6,500,1000,active,Organic Search
+RNT-1163,CUST-0218,Gurugram,Wardrobe,2-Door Wardrobe,2025-12-15,6,900,1800,active,Google Ads
+RNT-1164,CUST-0275,Gurugram,Sofa,3-Seater Fabric Sofa,2025-12-15,6,1100,2200,overdue,Partner
+RNT-1165,CUST-0257,Gurugram,Sofa,L-Shaped Sofa,2025-12-16,18,1900,3800,active,Partner
+RNT-1166,CUST-0643,Bengaluru,Bed,Single Bed with Storage,2025-12-16,6,1100,3300,overdue,Organic Search
+RNT-1167,CUST-0740,Hyderabad,Appliance,Double Door Refrigerator,2025-12-17,9,1150,1200,active,Organic Search
+RNT-1168,CUST-1244,Delhi,Bed,Queen Size Bed,2025-12-17,6,1200,2400,active,Instagram
+RNT-1169,CUST-0727,Gurugram,Sofa,L-Shaped Sofa,2025-12-17,12,2000,4000,active,Partner
+RNT-1170,CUST-0133,Pune,Workstation,Ergonomic Chair,2025-12-17,9,650,600,active,Google Ads
+RNT-1171,CUST-1020,Delhi,Appliance,43-inch Smart TV,2025-12-17,6,1150,1200,active,Google Ads
+RNT-1172,CUST-1117,Gurugram,Bed,King Size Bed,2025-12-17,6,1950,3900,active,Organic Search
+RNT-1173,CUST-1350,Pune,Appliance,Front Load Washing Machine,2025-12-17,9,1400,2800,overdue,Google Ads
+RNT-1174,CUST-1788,Gurugram,Appliance,43-inch Smart TV,2025-12-17,6,1050,3200,active,Google Ads
+RNT-1175,CUST-0887,Mumbai,Sofa,3-Seater Fabric Sofa,2025-12-19,6,1700,1700,active,Instagram
+RNT-1176,CUST-0401,Gurugram,Sofa,3-Seater Fabric Sofa,2025-12-20,12,1200,2400,active,Google Ads
+RNT-1177,CUST-1213,Jaipur,Bed,King Size Bed,2025-12-21,12,1650,1600,active,Organic Search
+RNT-1178,CUST-0376,Jaipur,Bed,Single Bed with Storage,2025-12-21,6,1000,2000,active,Referral
+RNT-1179,CUST-0765,Mumbai,Workstation,Study Table and Chair,2025-12-21,9,650,1300,active,Referral
+RNT-1180,CUST-0187,Bengaluru,Wardrobe,3-Door Wardrobe,2025-12-21,3,850,1700,active,Organic Search
+RNT-1181,CUST-0985,Gurugram,Appliance,Double Door Refrigerator,2025-12-21,12,1350,4000,active,Direct
+RNT-1182,CUST-1028,Mumbai, bed ,Single Bed with Storage,2025-12-22,12,1000,2000,active,Google Ads
+RNT-1183,CUST-1201,Hyderabad,Sofa,3-Seater Fabric Sofa,2025-12-22,24,1200,2400,active,Referral
+RNT-1184,CUST-0250,Delhi,Workstation,Ergonomic Chair,2025-12-23,24,550,1100,active,Partner
+RNT-1185,CUST-0671,Pune,Appliance,Front Load Washing Machine,2025-12-24,6,1000,2000,active,Google Ads
+RNT-1186,CUST-0295,Mumbai,Workstation,Ergonomic Chair,2025-12-24,18,650,600,active,Partner
+RNT-1187,CUST-0914, Bengaluru ,Bed,Queen Size Bed,2025-12-24,6,1300,2600,active,Google Ads
+RNT-1188,CUST-0485,Hyderabad,Bed,Queen Size Bed,2025-12-25,12,1100,2200,active,Referral
+RNT-1189,CUST-0103,Bengaluru,Dining,6-Seater Dining Set,2025-12-25,12,1050,2100,active,Instagram
+RNT-1190,CUST-0782,Gurugram, appliance ,Split AC 1.5 Ton,2025-12-25,12,1800,3600,active,Partner
+RNT-1191,CUST-1246,Gurugram,Dining,4-Seater Dining Set,2025-12-25,24,750,1500,active,Referral
+RNT-1192,CUST-0111,Bengaluru,Sofa,3-Seater Fabric Sofa,2025-12-25,12,1550,4600,active,Referral
+RNT-1193,CUST-0091,Hyderabad,Wardrobe,3-Door Wardrobe,2025-12-25,12,1200,2400,overdue,Direct
+RNT-1194,CUST-1090,Delhi,Workstation,Ergonomic Chair,2025-12-26,9,550,1100,active,Referral
+RNT-1195,CUST-0743,Gurugram,Appliance,Double Door Refrigerator,2025-12-26,18,1000,2000,active,Google Ads
+RNT-1196,CUST-1220,Gurugram,Sofa,3-Seater Fabric Sofa,2025-12-27,12,1600,1600,active,Instagram
+RNT-1197,CUST-1223,Bengaluru,Bed,Queen Size Bed,2025-12-27,24,1150,2300,active,Organic Search
+RNT-1198,CUST-1416,Hyderabad,Appliance,Front Load Washing Machine,2025-12-27,12,1250,2500,active,Partner
+RNT-1199,CUST-0724,Gurugram,Appliance,43-inch Smart TV,2025-12-28,9,1300,2600,active,Google Ads
+RNT-1200,CUST-1411,Pune,Bed,Single Bed with Storage,2025-12-28,9,1100,2200,active,Partner
